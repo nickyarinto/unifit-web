@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — uniFit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- SIDEBAR -->
+    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-neutral-100 px-6 py-7 flex flex-col justify-between">
+      <div>
+        <!-- Brand -->
+        <div class="flex items-center justify-between lg:block mb-9">
+          <a href="index.html" class="block w-fit">
+            <span class="block text-2xl font-extrabold tracking-tight leading-none">uniFit</span>
+            <span class="block text-[9px] font-medium tracking-[0.08em] uppercase text-neutral-600 mt-1.5">
+              Student Fitness Club
+            </span>
+          </a>
+
+          <!-- Tombol menu khusus layar HP -->
+          <button
+            type="button"
+            id="btnToggleSidebar"
+            class="lg:hidden px-3 py-1.5 rounded-lg bg-neutral-200 text-xs font-semibold text-neutral-900"
+          >
+            Menu
+          </button>
+        </div>
+
+        <!-- Navigasi -->
+        <div id="sidebarNav" class="hidden lg:block">
+          <p class="text-[9px] font-bold tracking-[0.08em] uppercase text-neutral-500 px-3 mb-3">
+            Workspace
+          </p>
+
+          <nav class="space-y-1">
+            <a
+              href="dashboard.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-neutral-900 text-white text-xs font-semibold transition"
+            >
+              <span class="text-[10px] font-medium text-neutral-300 w-4">01</span>
+              <span>Dashboard</span>
+            </a>
+
+            <a
+              href="membership.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">02</span>
+              <span>Membership</span>
+            </a>
+
+            <a
+              href="program.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">03</span>
+              <span>Program latihan</span>
+            </a>
+
+            <a
+              href="jadwal.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">04</span>
+              <span>Jadwal kelas</span>
+            </a>
+
+            <a
+              href="nutrisi.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">05</span>
+              <span>Nutrisi</span>
+            </a>
+
+            <a
+              href="notifikasi.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">06</span>
+              <span>Notifikasi</span>
+            </a>
+
+            <a
+              href="pengaturan.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">07</span>
+              <span>Pengaturan</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Kartu Promo Bawah -->
+      <div class="hidden lg:block bg-neutral-200/90 rounded-2xl p-5 mt-10">
+        <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-800">
+          Student Pro
+        </p>
+        <p class="text-lg font-extrabold tracking-tight leading-snug text-neutral-900 mt-2">
+          Lebih kuat,<br />
+          lebih hemat.
+        </p>
+        <a
+          href="membership.html"
+          class="inline-flex items-center gap-1 text-[11px] font-medium text-neutral-800 hover:text-neutral-900 hover:underline mt-4"
+        >
+          Kelola membership &rarr;
+        </a>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 min-w-0 px-6 sm:px-8 lg:px-10 py-6 space-y-6">
+
+      <!-- Top Bar -->
+      <header class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <h2 class="text-sm font-bold text-neutral-900">Ringkasan aktivitas</h2>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="relative flex-1 sm:flex-none">
+            <input
+              type="search"
+              id="inputCari"
+              placeholder="Cari kelas, program, bantuan..."
+              class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-neutral-100 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            />
+          </div>
+
+          <a
+            href="notifikasi.html"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-xs font-medium text-neutral-800 transition"
+          >
+            <span>Notifikasi</span>
+            <span class="font-bold text-neutral-900">3</span>
+          </a>
+
+          <div class="pl-1 text-left">
+            <p id="userName" class="text-xs font-bold text-neutral-900 leading-tight">
+              Nama Pengguna
+            </p>
+            <p id="userCampus" class="text-[10px] text-neutral-500 leading-tight mt-0.5">
+              Asal instansi Pengguna &#10003;
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <!-- Greeting & CTA -->
+      <section class="pt-2">
+        <p id="tanggalHariIni" class="text-[11px] text-neutral-600 mb-3">
+          Hari, Tanggal, Bulan, Tahun
+        </p>
+
+        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+          <div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-neutral-900">
+              Halo User, siap lanjutin
+              <span class="inline-block bg-neutral-300/80 px-2 py-0.5">progresmu?</span>
+            </h1>
+            <p class="mt-2">
+              <span class="inline-block bg-neutral-300/80 px-1.5 py-0.5 text-[11px] text-neutral-800">
+                Badan sehat, aset paling hebat.
+              </span>
+            </p>
+          </div>
+
+          <button
+            type="button"
+            id="btnCheckIn"
+            class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition w-fit shrink-0"
+          >
+            Check-in gym &#8599;
+          </button>
+        </div>
+      </section>
+
+      <!-- Hero Banner & Streak Card -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- Dark Motivational Card -->
+        <div class="lg:col-span-8 bg-neutral-900 text-white rounded-2xl p-7 sm:p-8 flex flex-col justify-between min-h-[180px]">
+          <div>
+            <p class="text-[9px] font-semibold tracking-[0.08em] uppercase text-neutral-300">
+              Week 03 / Keep it up
+            </p>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight mt-3">
+              Better than yesterday,<br />
+              Stronger every day.
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-1.5 text-xs text-neutral-200 mt-5">
+            <span>Weekly streak: 3 of 4 sessions</span>
+            <svg
+              class="w-3.5 h-3.5 text-white shrink-0"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M12 2.2c.5 3.1 4.8 6.8 5.7 10.6.7 3.1-1.3 7-5.7 7s-6.4-3.9-5.7-7C7.2 9 11.5 5.3 12 2.2z" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Konsistensi Card -->
+        <div class="lg:col-span-4 bg-neutral-100 rounded-2xl p-7 flex flex-col justify-between min-h-[180px]">
+          <div>
+            <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+              Konsistensi kamu
+            </p>
+            <p class="text-4xl font-extrabold tracking-tight text-neutral-900 mt-4">
+              7 hari
+            </p>
+          </div>
+
+          <p class="text-[11px] text-neutral-600 mt-5">
+            Streak terbaikmu bulan ini. Pertahankan!
+          </p>
+        </div>
+      </section>
+
+      <!-- 4 KPI Cards -->
+      <section class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
+          <p class="text-[11px] text-neutral-600">Sesi bulan ini</p>
+          <p class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">12</p>
+          <p class="text-[10px] text-neutral-500 mt-2">&uarr; 4 dari bulan lalu</p>
+        </div>
+
+        <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
+          <p class="text-[11px] text-neutral-600">Kalori terbakar</p>
+          <p class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">2.850</p>
+          <p class="text-[10px] text-neutral-500 mt-2">kcal / minggu ini</p>
+        </div>
+
+        <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
+          <p class="text-[11px] text-neutral-600">Menit aktif</p>
+          <p class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">540</p>
+          <p class="text-[10px] text-neutral-500 mt-2">Target 600 menit</p>
+        </div>
+
+        <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
+          <p class="text-[11px] text-neutral-600">Berat badan</p>
+          <p class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">68,5</p>
+          <p class="text-[10px] text-neutral-500 mt-2">kg &bull; turun 1,5 kg</p>
+        </div>
+      </section>
+
+      <!-- Aktivitas Mingguan & Kelas Berikutnya -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- Chart Batang Mingguan -->
+        <div class="lg:col-span-8 bg-neutral-100 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-3 mb-6">
+            <h3 class="text-sm sm:text-base font-bold text-neutral-900">Aktivitas mingguan</h3>
+            <button
+              type="button"
+              class="text-[11px] font-medium text-neutral-600 hover:text-neutral-900 transition"
+            >
+              Minggu ini &#9662;
+            </button>
+          </div>
+
+          <div class="grid grid-cols-7 gap-3 sm:gap-5 items-end pt-2">
+            <!-- Sen -->
+            <div class="flex flex-col items-center gap-2.5">
+              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[46%] bg-neutral-500 rounded-t-sm"></div>
+              </div>
+              <span class="text-[10px] text-neutral-600">Sen</span>
+            </div>
+
+            <!-- Sel -->
+            <div class="flex flex-col items-center gap-2.5">
+              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[68%] bg-neutral-500 rounded-t-sm"></div>
+              </div>
+              <span class="text-[10px] text-neutral-600">Sel</span>
+            </div>
+
+            <!-- Rab -->
+            <div class="flex flex-col items-center gap-2.5">
+              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[32%] bg-neutral-500 rounded-t-sm"></div>
+              </div>
+              <span class="text-[10px] text-neutral-600">Rab</span>
+            </div>
+
+            <!-- Kam -->
+            <div class="flex flex-col items-center gap-2.5">
+              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[92%] bg-neutral-500 rounded-t-sm"></div>
+              </div>
+              <span class="text-[10px] text-neutral-600">Kam</span>
+            </div>
+
+            <!-- Jum -->
+            <div class="flex flex-col items-center gap-2.5">
+              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[58%] bg-neutral-500 rounded-t-sm"></div>
+              </div>
+              <span class="text-[10px] text-neutral-600">Jum</span>
+            </div>
+
+            <!-- Sab (Peak) -->
+            <div class="flex flex-col items-center gap-2.5">
+              <div class="w-6 sm:w-8 h-32 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-full bg-neutral-900 rounded-md"></div>
+              </div>
+              <span class="text-[10px] font-semibold text-neutral-900">Sab</span>
+            </div>
+
+            <!-- Min -->
+            <div class="flex flex-col items-center gap-2.5">
+              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[18%] bg-neutral-500 rounded-t-sm"></div>
+              </div>
+              <span class="text-[10px] text-neutral-600">Min</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kelas Berikutnya -->
+        <div class="lg:col-span-4 bg-neutral-100 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold text-neutral-900">Kelas berikutnya</h3>
+
+            <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-700 mt-5">
+              Hari ini &bull; 16.00 &ndash; 17.00
+            </p>
+            <p class="text-xl font-extrabold tracking-tight text-neutral-900 mt-1.5">
+              Full body circuit
+            </p>
+            <p class="text-[11px] text-neutral-600 leading-relaxed mt-2">
+              Studio A &bull; Coach Raka<br />
+              45 menit latihan + 15 menit recovery
+            </p>
+          </div>
+
+          <a
+            href="jadwal.html"
+            class="mt-6 w-full text-left px-4 py-3 rounded-lg bg-neutral-200 hover:bg-neutral-300 text-xs font-semibold text-neutral-900 transition"
+          >
+            Lihat booking &rarr;
+          </a>
+        </div>
+      </section>
+
+      <!-- Program Hari Ini -->
+      <section class="bg-neutral-100 rounded-2xl px-6 sm:px-7 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-700">
+            Program hari ini
+          </p>
+          <h3 class="text-lg sm:text-xl font-extrabold tracking-tight text-neutral-900 mt-1">
+            Upper body &bull; Strength builder
+          </h3>
+          <div class="flex flex-wrap items-center gap-4 text-[11px] text-neutral-600 mt-1.5">
+            <span>6 gerakan</span>
+            <span>45 menit</span>
+            <span>Level pemula&ndash;menengah</span>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          id="btnMulaiLatihan"
+          class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition w-fit shrink-0"
+        >
+          Mulai latihan &rarr;
+        </button>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    // Toggle sidebar di layar HP
+    const btnToggleSidebar = document.getElementById('btnToggleSidebar');
+    const sidebarNav = document.getElementById('sidebarNav');
+    if (btnToggleSidebar && sidebarNav) {
+      btnToggleSidebar.addEventListener('click', () => {
+        sidebarNav.classList.toggle('hidden');
+      });
+    }
+  </script>
+  <script src="js/data.js"></script>
+  <script src="js/frontend.js"></script>
+</body>
+</html>

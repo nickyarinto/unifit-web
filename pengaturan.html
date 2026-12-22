@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pengaturan — uniFit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- SIDEBAR -->
+    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-neutral-100 px-6 py-7 flex flex-col justify-between">
+      <div>
+        <!-- Brand -->
+        <div class="flex items-center justify-between lg:block mb-9">
+          <a href="index.html" class="block w-fit">
+            <span class="block text-2xl font-extrabold tracking-tight leading-none">uniFit</span>
+            <span class="block text-[9px] font-medium tracking-[0.08em] uppercase text-neutral-600 mt-1.5">
+              Student Fitness Club
+            </span>
+          </a>
+
+          <button
+            type="button"
+            id="btnToggleSidebar"
+            class="lg:hidden px-3 py-1.5 rounded-lg bg-neutral-200 text-xs font-semibold text-neutral-900"
+          >
+            Menu
+          </button>
+        </div>
+
+        <!-- Navigasi -->
+        <div id="sidebarNav" class="hidden lg:block">
+          <p class="text-[9px] font-bold tracking-[0.08em] uppercase text-neutral-500 px-3 mb-3">
+            Workspace
+          </p>
+
+          <nav class="space-y-1">
+            <a
+              href="dashboard.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">01</span>
+              <span>Dashboard</span>
+            </a>
+
+            <a
+              href="membership.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">02</span>
+              <span>Membership</span>
+            </a>
+
+            <a
+              href="program.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">03</span>
+              <span>Program latihan</span>
+            </a>
+
+            <a
+              href="jadwal.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">04</span>
+              <span>Jadwal kelas</span>
+            </a>
+
+            <a
+              href="nutrisi.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">05</span>
+              <span>Nutrisi</span>
+            </a>
+
+            <a
+              href="notifikasi.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">06</span>
+              <span>Notifikasi</span>
+            </a>
+
+            <a
+              href="pengaturan.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-neutral-900 text-white text-xs font-semibold transition"
+            >
+              <span class="text-[10px] font-medium text-neutral-300 w-4">07</span>
+              <span>Pengaturan</span>
+            </a>
+          </nav>
+
+          <!-- Tombol Keluar khusus tampilan HP -->
+          <button
+            type="button"
+            class="btn-logout lg:hidden mt-5 w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-semibold text-neutral-800 hover:bg-neutral-200 transition"
+          >
+            Keluar akun &#8599;
+          </button>
+        </div>
+      </div>
+
+      <!-- Bagian Bawah Sidebar (Desktop) -->
+      <div class="hidden lg:block space-y-6 mt-10">
+        <div class="bg-neutral-200/90 rounded-2xl p-5">
+          <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-800">
+            Student Pro
+          </p>
+          <p class="text-lg font-extrabold tracking-tight leading-snug text-neutral-900 mt-2">
+            Lebih kuat,<br />
+            lebih hemat.
+          </p>
+          <a
+            href="membership.html"
+            class="inline-flex items-center gap-1 text-[11px] font-medium text-neutral-800 hover:text-neutral-900 hover:underline mt-4"
+          >
+            Kelola membership &rarr;
+          </a>
+        </div>
+
+        <button
+          type="button"
+          class="btn-logout inline-flex items-center gap-1.5 px-2 text-xs font-medium text-neutral-800 hover:text-neutral-900 hover:underline transition"
+        >
+          Keluar akun &#8599;
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 min-w-0 px-6 sm:px-8 lg:px-10 py-6 space-y-6">
+
+      <!-- Top Bar -->
+      <header class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <h2 class="text-sm font-bold text-neutral-900">Pengaturan akun</h2>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="relative flex-1 sm:flex-none">
+            <input
+              type="search"
+              id="inputCari"
+              placeholder="Cari kelas, program, bantuan..."
+              class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-neutral-100 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            />
+          </div>
+
+          <a
+            href="notifikasi.html"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-xs font-medium text-neutral-800 transition"
+          >
+            <span>Notifikasi</span>
+            <span class="font-bold text-neutral-900">3</span>
+          </a>
+
+          <div class="pl-1 text-left">
+            <p id="userName" class="text-xs font-bold text-neutral-900 leading-tight">
+              Nama Pengguna
+            </p>
+            <p id="userCampus" class="text-[10px] text-neutral-500 leading-tight mt-0.5">
+              Asal Instansi &#10003;
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <!-- Intro Headline -->
+      <section class="pt-1 space-y-3">
+        <p class="text-[11px] text-neutral-600">
+          Atur
+          <span class="inline-block bg-neutral-300/75 px-1.5 py-0.5 text-neutral-900">target dan preferensi</span>
+          latihanmu.
+        </p>
+
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-neutral-900">
+          Sesuaikan uniFit dengan ritme kuliahmu.
+        </h1>
+      </section>
+
+      <!-- Grid Pengaturan -->
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+
+        <!-- Kolom Kiri (Profil & Target Latihan) -->
+        <div class="xl:col-span-7 space-y-5">
+
+          <!-- Card 1: Profil Akun -->
+          <section class="bg-neutral-100 rounded-2xl p-6 sm:p-7">
+            <div class="mb-5">
+              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+                01 / Profil mahasiswa
+              </p>
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900 mt-1">
+                Informasi akun
+              </h3>
+            </div>
+
+            <form id="formProfil" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="inputNama" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                    Nama lengkap
+                  </label>
+                  <input
+                    type="text"
+                    id="inputNama"
+                    placeholder="Contoh: Nama Lengkap"
+                    required
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  />
+                </div>
+
+                <div>
+                  <label for="inputInstansi" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                    Asal instansi / kampus
+                  </label>
+                  <input
+                    type="text"
+                    id="inputInstansi"
+                    placeholder="Contoh: Nama Kampus"
+                    required
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="inputEmail" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                    Email kampus
+                  </label>
+                  <input
+                    type="email"
+                    id="inputEmail"
+                    placeholder="user@kampus.ac.id"
+                    required
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  />
+                </div>
+
+                <div>
+                  <label for="inputTelepon" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                    Nomor WhatsApp
+                  </label>
+                  <input
+                    type="tel"
+                    id="inputTelepon"
+                    placeholder="08xxxxxxxxxx"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  />
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+                <p id="statusProfil" class="text-[11px] font-medium text-neutral-600"></p>
+                <button
+                  type="submit"
+                  class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+                >
+                  Simpan profil
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Card 2: Target & Preferensi Latihan -->
+          <section class="bg-neutral-100 rounded-2xl p-6 sm:p-7">
+            <div class="mb-5">
+              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+                02 / Personalisasi
+              </p>
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900 mt-1">
+                Target &amp; preferensi latihan
+              </h3>
+            </div>
+
+            <form id="formTarget" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="selectTujuan" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                    Fokus utama
+                  </label>
+                  <select
+                    id="selectTujuan"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  >
+                    <option value="Jaga kebugaran &amp; stamina">Jaga kebugaran &amp; stamina</option>
+                    <option value="Bangun kekuatan &amp; massa otot">Bangun kekuatan &amp; massa otot</option>
+                    <option value="Turunkan berat badan">Turunkan berat badan</option>
+                    <option value="Mobilitas &amp; pemulihan">Mobilitas &amp; pemulihan</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="selectFrekuensi" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                    Target sesi per minggu
+                  </label>
+                  <select
+                    id="selectFrekuensi"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  >
+                    <option value="2">2 sesi / minggu</option>
+                    <option value="3" selected>3 sesi / minggu</option>
+                    <option value="4">4 sesi / minggu</option>
+                    <option value="5">5 sesi / minggu</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label for="selectWaktu" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                    Jam favorit
+                  </label>
+                  <select
+                    id="selectWaktu"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  >
+                    <option value="Pagi (06.00–10.00)">Pagi (06.00&ndash;10.00)</option>
+                    <option value="Siang (12.00–15.00)">Siang (12.00&ndash;15.00)</option>
+                    <option value="Sore (16.00–19.00)" selected>Sore (16.00&ndash;19.00)</option>
+                    <option value="Malam (19.00–21.00)">Malam (19.00&ndash;21.00)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="inputTargetKalori" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                    Target kalori (kcal)
+                  </label>
+                  <input
+                    type="number"
+                    id="inputTargetKalori"
+                    min="1200"
+                    max="5000"
+                    value="2200"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  />
+                </div>
+
+                <div>
+                  <label for="inputTargetAir" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                    Target air (liter)
+                  </label>
+                  <input
+                    type="number"
+                    id="inputTargetAir"
+                    min="1"
+                    max="6"
+                    step="0.25"
+                    value="2.5"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  />
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+                <p id="statusTarget" class="text-[11px] font-medium text-neutral-600"></p>
+                <button
+                  type="submit"
+                  class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+                >
+                  Simpan preferensi
+                </button>
+              </div>
+            </form>
+          </section>
+
+        </div>
+
+        <!-- Kolom Kanan (Notifikasi & Keamanan) -->
+        <div class="xl:col-span-5 space-y-5">
+
+          <!-- Card 3: Preferensi Notifikasi -->
+          <section class="bg-neutral-100 rounded-2xl p-6 sm:p-7">
+            <div class="mb-5">
+              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+                03 / Pengingat
+              </p>
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900 mt-1">
+                Preferensi notifikasi
+              </h3>
+            </div>
+
+            <div class="divide-y divide-neutral-300/70">
+              <label class="py-3.5 flex items-center justify-between gap-4 cursor-pointer">
+                <div>
+                  <p class="text-xs font-bold text-neutral-900">Pengingat jadwal kelas</p>
+                  <p class="text-[11px] text-neutral-600 mt-0.5">Kirim pengingat 30 menit sebelum sesi.</p>
+                </div>
+                <input
+                  type="checkbox"
+                  id="prefKelas"
+                  checked
+                  class="pref-toggle w-4 h-4 accent-neutral-900 shrink-0"
+                />
+              </label>
+
+              <label class="py-3.5 flex items-center justify-between gap-4 cursor-pointer">
+                <div>
+                  <p class="text-xs font-bold text-neutral-900">Pengingat hidrasi harian</p>
+                  <p class="text-[11px] text-neutral-600 mt-0.5">Notifikasi berkala sampai target 2,5 L tercapai.</p>
+                </div>
+                <input
+                  type="checkbox"
+                  id="prefHidrasi"
+                  checked
+                  class="pref-toggle w-4 h-4 accent-neutral-900 shrink-0"
+                />
+              </label>
+
+              <label class="py-3.5 flex items-center justify-between gap-4 cursor-pointer">
+                <div>
+                  <p class="text-xs font-bold text-neutral-900">Promo &amp; info membership</p>
+                  <p class="text-[11px] text-neutral-600 mt-0.5">Penawaran paket mahasiswa dan jadwal kelas baru.</p>
+                </div>
+                <input
+                  type="checkbox"
+                  id="prefPromo"
+                  class="pref-toggle w-4 h-4 accent-neutral-900 shrink-0"
+                />
+              </label>
+            </div>
+            <p id="statusPref" class="text-[11px] font-medium text-neutral-600 mt-3"></p>
+          </section>
+
+          <!-- Card 4: Keamanan Akun -->
+          <section class="bg-neutral-100 rounded-2xl p-6 sm:p-7">
+            <div class="mb-5">
+              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+                04 / Keamanan
+              </p>
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900 mt-1">
+                Ubah kata sandi
+              </h3>
+            </div>
+
+            <form id="formPassword" class="space-y-3.5">
+              <div>
+                <label for="passLama" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  Kata sandi saat ini
+                </label>
+                <input
+                  type="password"
+                  id="passLama"
+                  placeholder="Masukkan kata sandi lama"
+                  required
+                  class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                />
+              </div>
+
+              <div>
+                <label for="passBaru" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  Kata sandi baru
+                </label>
+                <input
+                  type="password"
+                  id="passBaru"
+                  minlength="8"
+                  placeholder="Minimal 8 karakter"
+                  required
+                  class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                />
+              </div>
+
+              <div>
+                <label for="passKonfirmasi" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  Konfirmasi kata sandi baru
+                </label>
+                <input
+                  type="password"
+                  id="passKonfirmasi"
+                  minlength="8"
+                  placeholder="Ulangi kata sandi baru"
+                  required
+                  class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                />
+              </div>
+
+              <p id="statusPassword" class="text-[11px] font-medium text-neutral-600 min-h-[1rem]"></p>
+
+              <button
+                type="submit"
+                class="w-full text-center px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+              >
+                Perbarui kata sandi
+              </button>
+            </form>
+          </section>
+
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <script>
+    // Toggle sidebar di layar HP
+    const btnToggleSidebar = document.getElementById('btnToggleSidebar');
+    const sidebarNav = document.getElementById('sidebarNav');
+    if (btnToggleSidebar && sidebarNav) {
+      btnToggleSidebar.addEventListener('click', () => {
+        sidebarNav.classList.toggle('hidden');
+      });
+    }
+
+    const SETTINGS_KEY = 'unifit_settings';
+
+    function loadSettings() {
+      try {
+        return JSON.parse(localStorage.getItem(SETTINGS_KEY)) || {};
+      } catch {
+        return {};
+      }
+    }
+
+    function saveSettings(partial) {
+      const merged = { ...loadSettings(), ...partial };
+      localStorage.setItem(SETTINGS_KEY, JSON.stringify(merged));
+      return merged;
+    }
+
+    function showStatus(el, message, isError = false) {
+      if (!el) return;
+      el.textContent = message;
+      el.className = isError
+        ? 'text-[11px] font-semibold text-red-600'
+        : 'text-[11px] font-semibold text-neutral-900';
+      setTimeout(() => {
+        if (el.textContent === message) el.textContent = '';
+      }, 3000);
+    }
+
+    // Muat data tersimpan ke form & header
+    const saved = loadSettings();
+    const userNameEl = document.getElementById('userName');
+    const userCampusEl = document.getElementById('userCampus');
+
+    if (saved.nama) {
+      document.getElementById('inputNama').value = saved.nama;
+      userNameEl.textContent = saved.nama;
+    }
+    if (saved.instansi) {
+      document.getElementById('inputInstansi').value = saved.instansi;
+      userCampusEl.textContent = `${saved.instansi} \u2713`;
+    }
+    if (saved.email) document.getElementById('inputEmail').value = saved.email;
+    if (saved.telepon) document.getElementById('inputTelepon').value = saved.telepon;
+    if (saved.tujuan) document.getElementById('selectTujuan').value = saved.tujuan;
+    if (saved.frekuensi) document.getElementById('selectFrekuensi').value = saved.frekuensi;
+    if (saved.waktuFavorit) document.getElementById('selectWaktu').value = saved.waktuFavorit;
+    if (saved.targetKalori) document.getElementById('inputTargetKalori').value = saved.targetKalori;
+    if (saved.targetAir) document.getElementById('inputTargetAir').value = saved.targetAir;
+    if (typeof saved.prefKelas === 'boolean') document.getElementById('prefKelas').checked = saved.prefKelas;
+    if (typeof saved.prefHidrasi === 'boolean') document.getElementById('prefHidrasi').checked = saved.prefHidrasi;
+    if (typeof saved.prefPromo === 'boolean') document.getElementById('prefPromo').checked = saved.prefPromo;
+
+    // Simpan Profil
+    document.getElementById('formProfil')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nama = document.getElementById('inputNama').value.trim();
+      const instansi = document.getElementById('inputInstansi').value.trim();
+      const email = document.getElementById('inputEmail').value.trim();
+      const telepon = document.getElementById('inputTelepon').value.trim();
+
+      saveSettings({ nama, instansi, email, telepon });
+      userNameEl.textContent = nama || 'Nama Pengguna';
+      userCampusEl.textContent = instansi ? `${instansi} \u2713` : 'Asal Instansi \u2713';
+      showStatus(document.getElementById('statusProfil'), 'Perubahan profil tersimpan.');
+    });
+
+    // Simpan Target & Preferensi Latihan
+    document.getElementById('formTarget')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      saveSettings({
+        tujuan: document.getElementById('selectTujuan').value,
+        frekuensi: document.getElementById('selectFrekuensi').value,
+        waktuFavorit: document.getElementById('selectWaktu').value,
+        targetKalori: document.getElementById('inputTargetKalori').value,
+        targetAir: document.getElementById('inputTargetAir').value,
+      });
+      showStatus(document.getElementById('statusTarget'), 'Target & preferensi tersimpan.');
+    });
+
+    // Auto-save Preferensi Notifikasi
+    document.querySelectorAll('.pref-toggle').forEach((toggle) => {
+      toggle.addEventListener('change', () => {
+        saveSettings({
+          prefKelas: document.getElementById('prefKelas').checked,
+          prefHidrasi: document.getElementById('prefHidrasi').checked,
+          prefPromo: document.getElementById('prefPromo').checked,
+        });
+        showStatus(document.getElementById('statusPref'), 'Preferensi pengingat diperbarui.');
+      });
+    });
+
+    // Validasi Ubah Kata Sandi (Demo)
+    document.getElementById('formPassword')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const passBaru = document.getElementById('passBaru').value;
+      const passKonfirmasi = document.getElementById('passKonfirmasi').value;
+      const statusEl = document.getElementById('statusPassword');
+
+      if (passBaru !== passKonfirmasi) {
+        showStatus(statusEl, 'Konfirmasi kata sandi tidak cocok.', true);
+        return;
+      }
+      e.target.reset();
+      showStatus(statusEl, 'Kata sandi berhasil diperbarui (mode demo).');
+    });
+
+    // Tombol Keluar Akun
+    document.querySelectorAll('.btn-logout').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (confirm('Keluar dari akun uniFit?')) {
+          window.location.href = 'login.html';
+        }
+      });
+    });
+  </script>
+  <script src="js/data.js"></script>
+  <script src="js/frontend.js"></script>
+</body>
+</html>

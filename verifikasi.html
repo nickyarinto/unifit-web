@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verifikasi Email Kampus — uniFit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased">
+
+  <div class="min-h-screen max-w-6xl mx-auto px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+
+    <!-- KOLOM KIRI: Brand + Placeholder Foto + Tagline (sama dengan daftar.html) -->
+    <div class="lg:col-span-6 flex flex-col">
+      <a href="index.html" class="text-xl font-extrabold tracking-tight mb-5 w-fit">
+        uniFit
+      </a>
+
+      <div
+        class="relative flex-1 min-h-[380px] lg:min-h-[620px] rounded-2xl bg-neutral-100 border border-neutral-300 flex flex-col justify-between p-7 sm:p-9 overflow-hidden"
+      >
+        <div class="flex-1 flex flex-col items-center justify-center text-neutral-500 pt-10">
+          <span class="text-sm font-semibold text-neutral-800">photo</span>
+          <span class="text-[11px] mt-1">&approx; 3:4 &bull; 642 &times; 878 px</span>
+        </div>
+
+        <div class="relative z-10 mt-8">
+          <p class="text-[10px] font-bold tracking-[0.08em] uppercase text-neutral-900 mb-3">
+            Your campus. Your flow.
+          </p>
+
+          <h2 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-neutral-900">
+            Kita bisa,<br />
+            <span class="inline-block bg-neutral-400/70 px-2 py-0.5 mt-1">karena terbiasa.</span>
+          </h2>
+
+          <p class="text-sm text-neutral-700 leading-relaxed mt-4 max-w-xs">
+            Bergabung dengan 2.400+ mahasiswa yang memilih sehat, tanpa ribet.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- KOLOM KANAN: Form Verifikasi OTP -->
+    <div class="lg:col-span-6 flex flex-col">
+      <div class="w-full max-w-md mx-auto lg:mx-0 lg:ml-6 flex-1 flex flex-col">
+        <a
+          href="index.html"
+          class="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-600 hover:text-neutral-900 transition mb-16 lg:mb-24 w-fit"
+        >
+          &larr; Kembali ke beranda
+        </a>
+
+        <div>
+          <p class="text-[10px] font-bold tracking-[0.08em] uppercase text-neutral-900 mb-2">
+            02 / Verifikasi mahasiswa
+          </p>
+
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-900">
+            Cek email kampusmu.
+          </h1>
+          <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed mt-2 mb-7">
+            Masukkan 6 digit kode yang kami kirim ke<br />
+            <span id="displayEmail" class="text-neutral-700">user@kampus.ac.id</span>
+          </p>
+
+          <!-- Form 6 Digit OTP -->
+          <form id="formVerifikasi" class="space-y-4">
+            <div class="flex items-center gap-2.5 sm:gap-3" id="otpInputs">
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                placeholder="2"
+                aria-label="Digit 1"
+                required
+                class="otp-digit w-11 h-12 sm:w-12 sm:h-14 text-center text-lg sm:text-xl font-bold rounded-lg bg-neutral-100 border border-neutral-400 text-neutral-900 placeholder:text-neutral-900/80 focus:outline-none focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900 focus:bg-white transition"
+              />
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                placeholder="4"
+                aria-label="Digit 2"
+                required
+                class="otp-digit w-11 h-12 sm:w-12 sm:h-14 text-center text-lg sm:text-xl font-bold rounded-lg bg-neutral-100 border border-neutral-400 text-neutral-900 placeholder:text-neutral-900/80 focus:outline-none focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900 focus:bg-white transition"
+              />
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                placeholder="8"
+                aria-label="Digit 3"
+                required
+                class="otp-digit w-11 h-12 sm:w-12 sm:h-14 text-center text-lg sm:text-xl font-bold rounded-lg bg-neutral-100 border border-neutral-400 text-neutral-900 placeholder:text-neutral-900/80 focus:outline-none focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900 focus:bg-white transition"
+              />
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                placeholder="1"
+                aria-label="Digit 4"
+                required
+                class="otp-digit w-11 h-12 sm:w-12 sm:h-14 text-center text-lg sm:text-xl font-bold rounded-lg bg-neutral-100 border border-neutral-400 text-neutral-900 placeholder:text-neutral-900/80 focus:outline-none focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900 focus:bg-white transition"
+              />
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                placeholder="0"
+                aria-label="Digit 5"
+                required
+                class="otp-digit w-11 h-12 sm:w-12 sm:h-14 text-center text-lg sm:text-xl font-bold rounded-lg bg-neutral-100 border border-neutral-400 text-neutral-900 placeholder:text-neutral-900/80 focus:outline-none focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900 focus:bg-white transition"
+              />
+              <input
+                type="text"
+                inputmode="numeric"
+                maxlength="1"
+                placeholder="6"
+                aria-label="Digit 6"
+                required
+                class="otp-digit w-11 h-12 sm:w-12 sm:h-14 text-center text-lg sm:text-xl font-bold rounded-lg bg-neutral-100 border-2 border-neutral-900 text-neutral-900 placeholder:text-neutral-900/80 focus:outline-none focus:border-neutral-900 focus:ring-1 focus:ring-neutral-900 focus:bg-white transition"
+              />
+            </div>
+
+            <p class="text-[11px] text-neutral-500">
+              Kode berlaku selama <span id="timerKode" class="tabular-nums">04:59</span>
+            </p>
+
+            <button
+              type="submit"
+              class="w-full text-left px-4 py-3.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+            >
+              Verifikasi &amp; lanjutkan &rarr;
+            </button>
+          </form>
+
+          <p class="text-[11px] text-neutral-500 mt-5">
+            Belum menerima kode?
+            <button
+              type="button"
+              id="btnKirimUlang"
+              class="ml-1 text-neutral-600 hover:text-neutral-900 transition cursor-not-allowed"
+              disabled
+            >
+              Kirim ulang dalam <span id="timerResend" class="tabular-nums">00:45</span>
+            </button>
+          </p>
+
+          <!-- Info Box -->
+          <div class="bg-neutral-100 rounded-xl px-5 py-4 mt-8">
+            <p class="text-xs font-bold text-neutral-900">Akses eksklusif mahasiswa</p>
+            <p class="text-[11px] text-neutral-600 leading-relaxed mt-1.5">
+              Email kampus membantu kami memastikan harga khusus mahasiswa tetap tepat sasaran.
+            </p>
+          </div>
+
+          <p class="text-[11px] text-neutral-600 mt-7">
+            Salah email?
+            <a href="daftar.html" class="font-bold text-neutral-900 hover:underline ml-0.5">
+              Ubah alamat email
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

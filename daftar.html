@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registrasi Akun — uniFit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased">
+
+  <div class="min-h-screen max-w-6xl mx-auto px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+
+    <!-- KOLOM KIRI: Brand + Placeholder Foto + Tagline -->
+    <div class="lg:col-span-6 flex flex-col">
+      <a href="index.html" class="text-xl font-extrabold tracking-tight mb-5 w-fit">
+        uniFit
+      </a>
+
+      <!-- Nanti saat pasang foto asli, jadikan wrapper relative dan ganti background placeholder dengan <img> absolute inset-0 object-cover -->
+      <div
+        class="relative flex-1 min-h-[380px] lg:min-h-[620px] rounded-2xl bg-neutral-100 border border-neutral-300 flex flex-col justify-between p-7 sm:p-9 overflow-hidden"
+      >
+        <!-- Spacer atas agar tulisan 'photo' tepat di tengah -->
+        <div class="flex-1 flex flex-col items-center justify-center text-neutral-500 pt-10">
+          <span class="text-sm font-semibold text-neutral-800">photo</span>
+          <span class="text-[11px] mt-1">&approx; 3:4 &bull; 642 &times; 878 px</span>
+        </div>
+
+        <!-- Teks bawah kiri -->
+        <div class="relative z-10 mt-8">
+          <p class="text-[10px] font-bold tracking-[0.08em] uppercase text-neutral-900 mb-3">
+            Your campus. Your flow.
+          </p>
+
+          <h2 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-neutral-900">
+            Kita bisa,<br />
+            <span class="inline-block bg-neutral-400/70 px-2 py-0.5 mt-1">karena terbiasa.</span>
+          </h2>
+
+          <p class="text-sm text-neutral-700 leading-relaxed mt-4 max-w-xs">
+            Bergabung dengan 2.400+ mahasiswa yang memilih sehat, tanpa ribet.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- KOLOM KANAN: Form Registrasi -->
+    <div class="lg:col-span-6 flex flex-col justify-center">
+      <div class="w-full max-w-md mx-auto lg:mx-0 lg:ml-6">
+        <a
+          href="index.html"
+          class="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-600 hover:text-neutral-900 transition mb-8"
+        >
+          &larr; Kembali ke beranda
+        </a>
+
+        <p class="text-[10px] font-bold tracking-[0.08em] uppercase text-neutral-900 mb-2">
+          01 / Perjalananmu dimulai dari sini!
+        </p>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-900">
+          Bikin akun dulu, yuk!
+        </h1>
+        <p class="text-xs sm:text-sm text-neutral-600 mt-1.5 mb-6">
+          Satu pintu untuk semua progresmu.
+        </p>
+
+        <!-- Tombol Akun Google -->
+        <button
+          type="button"
+          id="btnGoogle"
+          class="w-full text-left px-4 py-3 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-xs font-bold text-neutral-900 transition"
+        >
+          Daftar dengan Akun Google
+        </button>
+
+        <p class="text-center text-[11px] text-neutral-500 my-4">
+          atau gunakan email kampus
+        </p>
+
+        <!-- Form Email Kampus -->
+        <form id="formDaftar" class="space-y-4">
+          <div>
+            <label for="nama" class="block text-xs font-bold text-neutral-900 mb-1.5">
+              Nama lengkap
+            </label>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              placeholder="Contoh: Nama Lengkap"
+              required
+              class="w-full px-4 py-3 rounded-lg bg-neutral-100 border border-neutral-400 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            />
+          </div>
+
+          <div>
+            <label for="email" class="block text-xs font-bold text-neutral-900 mb-1.5">
+              Email kampus
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="user@kampus.ac.id"
+              required
+              class="w-full px-4 py-3 rounded-lg bg-neutral-100 border border-neutral-400 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            />
+          </div>
+
+          <div>
+            <label for="password" class="block text-xs font-bold text-neutral-900 mb-1.5">
+              Kata sandi
+            </label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              minlength="8"
+              placeholder="Minimal 8 karakter"
+              required
+              class="w-full px-4 py-3 rounded-lg bg-neutral-100 border border-neutral-400 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            />
+            <p class="text-[10px] text-neutral-600 mt-1.5">
+              &#10003; Gunakan huruf besar, angka, dan simbol
+            </p>
+          </div>
+
+          <label class="flex items-center gap-2 text-[11px] text-neutral-600 pt-1 cursor-pointer select-none">
+            <input
+              type="checkbox"
+              id="setuju"
+              required
+              class="w-3.5 h-3.5 rounded border-neutral-400 accent-neutral-900"
+            />
+            <span>Saya setuju dengan Syarat &amp; ketentuan dan Privasi.</span>
+          </label>
+
+          <button
+            type="submit"
+            class="w-full text-left px-4 py-3.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition mt-2"
+          >
+            Buat akun mahasiswa &rarr;
+          </button>
+        </form>
+
+        <p class="text-center text-xs text-neutral-700 mt-5">
+          Sudah punya akun?
+          <a href="login.html" class="font-bold text-neutral-900 hover:underline ml-0.5">Masuk</a>
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

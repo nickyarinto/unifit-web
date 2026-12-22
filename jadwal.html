@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jadwal Kelas — uniFit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- SIDEBAR -->
+    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-neutral-100 px-6 py-7 flex flex-col justify-between">
+      <div>
+        <!-- Brand -->
+        <div class="flex items-center justify-between lg:block mb-9">
+          <a href="index.html" class="block w-fit">
+            <span class="block text-2xl font-extrabold tracking-tight leading-none">uniFit</span>
+            <span class="block text-[9px] font-medium tracking-[0.08em] uppercase text-neutral-600 mt-1.5">
+              Student Fitness Club
+            </span>
+          </a>
+
+          <button
+            type="button"
+            id="btnToggleSidebar"
+            class="lg:hidden px-3 py-1.5 rounded-lg bg-neutral-200 text-xs font-semibold text-neutral-900"
+          >
+            Menu
+          </button>
+        </div>
+
+        <!-- Navigasi -->
+        <div id="sidebarNav" class="hidden lg:block">
+          <p class="text-[9px] font-bold tracking-[0.08em] uppercase text-neutral-500 px-3 mb-3">
+            Workspace
+          </p>
+
+          <nav class="space-y-1">
+            <a
+              href="dashboard.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">01</span>
+              <span>Dashboard</span>
+            </a>
+
+            <a
+              href="membership.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">02</span>
+              <span>Membership</span>
+            </a>
+
+            <a
+              href="program.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">03</span>
+              <span>Program latihan</span>
+            </a>
+
+            <a
+              href="jadwal.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-neutral-900 text-white text-xs font-semibold transition"
+            >
+              <span class="text-[10px] font-medium text-neutral-300 w-4">04</span>
+              <span>Jadwal kelas</span>
+            </a>
+
+            <a
+              href="nutrisi.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">05</span>
+              <span>Nutrisi</span>
+            </a>
+
+            <a
+              href="notifikasi.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">06</span>
+              <span>Notifikasi</span>
+            </a>
+
+            <a
+              href="pengaturan.html"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+            >
+              <span class="text-[10px] text-neutral-500 w-4">07</span>
+              <span>Pengaturan</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Kartu Promo Bawah -->
+      <div class="hidden lg:block bg-neutral-200/90 rounded-2xl p-5 mt-10">
+        <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-800">
+          Student Pro
+        </p>
+        <p class="text-lg font-extrabold tracking-tight leading-snug text-neutral-900 mt-2">
+          Lebih kuat,<br />
+          lebih hemat.
+        </p>
+        <a
+          href="membership.html"
+          class="inline-flex items-center gap-1 text-[11px] font-medium text-neutral-800 hover:text-neutral-900 hover:underline mt-4"
+        >
+          Kelola membership &rarr;
+        </a>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 min-w-0 px-6 sm:px-8 lg:px-10 py-6 space-y-6">
+
+      <!-- Top Bar -->
+      <header class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <h2 class="text-sm font-bold text-neutral-900">Jadwal &amp; booking</h2>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="relative flex-1 sm:flex-none">
+            <input
+              type="search"
+              id="inputCari"
+              placeholder="Cari kelas, program, bantuan..."
+              class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-neutral-100 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            />
+          </div>
+
+          <a
+            href="notifikasi.html"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-xs font-medium text-neutral-800 transition"
+          >
+            <span>Notifikasi</span>
+            <span class="font-bold text-neutral-900">3</span>
+          </a>
+
+          <div class="pl-1 text-left">
+            <p id="userName" class="text-xs font-bold text-neutral-900 leading-tight">
+              Nama Pengguna
+            </p>
+            <p id="userCampus" class="text-[10px] text-neutral-500 leading-tight mt-0.5">
+              Asal Instansi &#10003;
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <!-- Intro Headline & Tombol Booking Saya -->
+      <section class="pt-1 space-y-4">
+        <p class="text-[11px] text-neutral-600">
+          Sesuaikan kelas latihan dengan jadwal kampusmu.
+        </p>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-neutral-900">
+            Saatnya gerak buat dirimu.
+          </h1>
+
+          <button
+            type="button"
+            id="btnBookingSaya"
+            class="inline-flex items-center justify-start px-5 py-3 rounded-lg bg-neutral-200 hover:bg-neutral-300 text-neutral-900 text-xs font-bold transition w-fit sm:min-w-[190px] shrink-0"
+          >
+            Booking saya &nbsp;(<span id="bookingCount">2</span>)
+          </button>
+        </div>
+      </section>
+
+      <!-- Bulan & Pemilih Hari Mingguan -->
+      <section class="space-y-4">
+        <div class="flex items-center justify-between gap-4">
+          <h2 id="labelBulan" class="text-lg sm:text-xl font-extrabold tracking-tight text-neutral-900">
+            Mei 2026
+          </h2>
+
+          <div class="inline-flex items-center gap-4 text-xs text-neutral-600">
+            <button
+              type="button"
+              id="btnMingguPrev"
+              aria-label="Minggu sebelumnya"
+              class="hover:text-neutral-900 px-1 transition"
+            >
+              &lsaquo;
+            </button>
+            <span class="font-medium text-neutral-800">Minggu ini</span>
+            <button
+              type="button"
+              id="btnMingguNext"
+              aria-label="Minggu berikutnya"
+              class="hover:text-neutral-900 px-1 transition"
+            >
+              &rsaquo;
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">
+          <button
+            type="button"
+            data-label="SENIN, 19 MEI"
+            class="day-btn text-left rounded-xl bg-neutral-100 hover:bg-neutral-200/80 text-neutral-900 px-4 py-4 transition"
+          >
+            <span class="block text-xs text-neutral-600">Sen</span>
+            <span class="block text-base font-extrabold mt-0.5">19</span>
+          </button>
+
+          <button
+            type="button"
+            data-label="SELASA, 20 MEI"
+            aria-pressed="true"
+            class="day-btn text-left rounded-xl bg-neutral-900 text-white px-4 py-4 transition"
+          >
+            <span class="block text-xs text-neutral-300">Sel</span>
+            <span class="block text-base font-extrabold mt-0.5">20</span>
+          </button>
+
+          <button
+            type="button"
+            data-label="RABU, 21 MEI"
+            class="day-btn text-left rounded-xl bg-neutral-100 hover:bg-neutral-200/80 text-neutral-900 px-4 py-4 transition"
+          >
+            <span class="block text-xs text-neutral-600">Rab</span>
+            <span class="block text-base font-extrabold mt-0.5">21</span>
+          </button>
+
+          <button
+            type="button"
+            data-label="KAMIS, 22 MEI"
+            class="day-btn text-left rounded-xl bg-neutral-100 hover:bg-neutral-200/80 text-neutral-900 px-4 py-4 transition"
+          >
+            <span class="block text-xs text-neutral-600">Kam</span>
+            <span class="block text-base font-extrabold mt-0.5">22</span>
+          </button>
+
+          <button
+            type="button"
+            data-label="JUMAT, 23 MEI"
+            class="day-btn text-left rounded-xl bg-neutral-100 hover:bg-neutral-200/80 text-neutral-900 px-4 py-4 transition"
+          >
+            <span class="block text-xs text-neutral-600">Jum</span>
+            <span class="block text-base font-extrabold mt-0.5">23</span>
+          </button>
+
+          <button
+            type="button"
+            data-label="SABTU, 24 MEI"
+            class="day-btn text-left rounded-xl bg-neutral-100 hover:bg-neutral-200/80 text-neutral-900 px-4 py-4 transition"
+          >
+            <span class="block text-xs text-neutral-600">Sab</span>
+            <span class="block text-base font-extrabold mt-0.5">24</span>
+          </button>
+
+          <button
+            type="button"
+            data-label="MINGGU, 25 MEI"
+            class="day-btn text-left rounded-xl bg-neutral-100 hover:bg-neutral-200/80 text-neutral-900 px-4 py-4 transition"
+          >
+            <span class="block text-xs text-neutral-600">Min</span>
+            <span class="block text-base font-extrabold mt-0.5">25</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Filter Pills -->
+      <section class="flex flex-wrap items-center gap-3">
+        <div class="relative">
+          <select
+            id="filterKategori"
+            aria-label="Filter kategori kelas"
+            class="appearance-none bg-neutral-200 hover:bg-neutral-300/80 text-neutral-900 text-[11px] font-bold pl-4 pr-8 py-2.5 rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-neutral-900 transition"
+          >
+            <option value="">Semua kelas</option>
+            <option value="Yoga">Yoga</option>
+            <option value="Strength">Strength</option>
+            <option value="HIIT">HIIT</option>
+            <option value="Recovery">Recovery</option>
+          </select>
+          <span class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[10px] text-neutral-700">&#9662;</span>
+        </div>
+
+        <div class="relative">
+          <select
+            id="filterLokasi"
+            aria-label="Filter lokasi gym"
+            class="appearance-none bg-neutral-200 hover:bg-neutral-300/80 text-neutral-900 text-[11px] font-bold pl-4 pr-8 py-2.5 rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-neutral-900 transition"
+          >
+            <option value="">Semua lokasi</option>
+            <option value="Studio A">Studio A</option>
+            <option value="Studio B">Studio B</option>
+            <option value="Gym kampus">Gym kampus</option>
+          </select>
+          <span class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[10px] text-neutral-700">&#9662;</span>
+        </div>
+
+        <div class="relative">
+          <select
+            id="filterLevel"
+            aria-label="Filter level latihan"
+            class="appearance-none bg-neutral-200 hover:bg-neutral-300/80 text-neutral-900 text-[11px] font-bold pl-4 pr-8 py-2.5 rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-neutral-900 transition"
+          >
+            <option value="">Level latihan</option>
+            <option value="Semua level">Semua level</option>
+            <option value="Pemula">Pemula</option>
+            <option value="Menengah">Menengah</option>
+          </select>
+          <span class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[10px] text-neutral-700">&#9662;</span>
+        </div>
+      </section>
+
+      <!-- Daftar Jadwal Kelas -->
+      <section class="space-y-4">
+        <p id="labelHariAktif" class="text-[10px] font-bold tracking-[0.06em] uppercase text-neutral-700">
+          SELASA, 20 MEI &bull; <span id="jumlahKelas">4</span> KELAS TERSEDIA
+        </p>
+
+        <div id="daftarKelas" class="space-y-3.5">
+
+          <!-- Kelas 1: Morning yoga -->
+          <article
+            class="kelas-card bg-neutral-100 rounded-2xl px-6 py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center"
+            data-kategori="Yoga"
+            data-lokasi="Studio B"
+            data-level="Semua level"
+            data-kuota="12 / 20 peserta"
+            data-booked="false"
+          >
+            <div class="md:col-span-2">
+              <p class="text-xl font-extrabold tracking-tight text-neutral-900 leading-none">07.00</p>
+              <p class="text-[11px] text-neutral-500 mt-2">08.00</p>
+            </div>
+
+            <div class="md:col-span-5">
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900">
+                Morning yoga
+              </h3>
+              <p class="text-[11px] text-neutral-500 mt-1">
+                Studio B &bull; Coach Nadya
+              </p>
+              <p class="text-[10px] text-neutral-700 mt-2">
+                <span class="font-bold text-neutral-900">Yoga</span> &bull; Semua level
+              </p>
+            </div>
+
+            <div class="md:col-span-2 md:self-start md:pt-1">
+              <p class="status-text text-[10px] text-neutral-600">12 / 20 peserta</p>
+            </div>
+
+            <div class="md:col-span-3 md:self-end">
+              <button
+                type="button"
+                class="btn-booking w-full text-left px-5 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+              >
+                Booking kelas
+              </button>
+            </div>
+          </article>
+
+          <!-- Kelas 2: Express strength -->
+          <article
+            class="kelas-card bg-neutral-100 rounded-2xl px-6 py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center"
+            data-kategori="Strength"
+            data-lokasi="Gym kampus"
+            data-level="Pemula"
+            data-kuota="8 / 15 peserta"
+            data-booked="false"
+          >
+            <div class="md:col-span-2">
+              <p class="text-xl font-extrabold tracking-tight text-neutral-900 leading-none">12.30</p>
+              <p class="text-[11px] text-neutral-500 mt-2">13.15</p>
+            </div>
+
+            <div class="md:col-span-5">
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900">
+                Express strength
+              </h3>
+              <p class="text-[11px] text-neutral-500 mt-1">
+                Gym kampus &bull; Coach Dimas
+              </p>
+              <p class="text-[10px] text-neutral-700 mt-2">
+                <span class="font-bold text-neutral-900">Strength</span> &bull; Pemula
+              </p>
+            </div>
+
+            <div class="md:col-span-2 md:self-start md:pt-1">
+              <p class="status-text text-[10px] text-neutral-600">8 / 15 peserta</p>
+            </div>
+
+            <div class="md:col-span-3 md:self-end">
+              <button
+                type="button"
+                class="btn-booking w-full text-left px-5 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+              >
+                Booking kelas
+              </button>
+            </div>
+          </article>
+
+          <!-- Kelas 3: Full body circuit (Sudah terkonfirmasi) -->
+          <article
+            class="kelas-card bg-neutral-200/85 rounded-2xl px-6 py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center"
+            data-kategori="HIIT"
+            data-lokasi="Studio A"
+            data-level="Menengah"
+            data-kuota="16 / 20 peserta"
+            data-booked="true"
+          >
+            <div class="md:col-span-2">
+              <p class="text-xl font-extrabold tracking-tight text-neutral-900 leading-none">16.00</p>
+              <p class="text-[11px] text-neutral-600 mt-2">17.00</p>
+            </div>
+
+            <div class="md:col-span-5">
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900">
+                Full body circuit
+              </h3>
+              <p class="text-[11px] text-neutral-600 mt-1">
+                Studio A &bull; Coach Raka
+              </p>
+              <p class="text-[10px] text-neutral-800 mt-2">
+                <span class="font-bold text-neutral-900">HIIT</span> &bull; Menengah
+              </p>
+            </div>
+
+            <div class="md:col-span-2 md:self-start md:pt-1">
+              <p class="status-text text-[10px] font-medium text-neutral-800">Booking terkonfirmasi</p>
+            </div>
+
+            <div class="md:col-span-3 md:self-end">
+              <button
+                type="button"
+                class="btn-booking w-full text-left sm:text-center px-4 py-3 rounded-lg text-neutral-900 hover:underline text-xs font-bold transition"
+              >
+                Lihat booking &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Kelas 4: Sunset mobility -->
+          <article
+            class="kelas-card bg-neutral-100 rounded-2xl px-6 py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center"
+            data-kategori="Recovery"
+            data-lokasi="Studio B"
+            data-level="Semua level"
+            data-kuota="18 / 20 peserta"
+            data-booked="false"
+          >
+            <div class="md:col-span-2">
+              <p class="text-xl font-extrabold tracking-tight text-neutral-900 leading-none">18.30</p>
+              <p class="text-[11px] text-neutral-500 mt-2">19.30</p>
+            </div>
+
+            <div class="md:col-span-5">
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900">
+                Sunset mobility
+              </h3>
+              <p class="text-[11px] text-neutral-500 mt-1">
+                Studio B &bull; Coach Nadya
+              </p>
+              <p class="text-[10px] text-neutral-700 mt-2">
+                <span class="font-bold text-neutral-900">Recovery</span> &bull; Semua level
+              </p>
+            </div>
+
+            <div class="md:col-span-2 md:self-start md:pt-1">
+              <p class="status-text text-[10px] text-neutral-600">18 / 20 peserta</p>
+            </div>
+
+            <div class="md:col-span-3 md:self-end">
+              <button
+                type="button"
+                class="btn-booking w-full text-left px-5 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+              >
+                Booking kelas
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <p id="pesanKosong" class="hidden text-center text-xs text-neutral-500 bg-neutral-100 rounded-2xl py-8">
+          Tidak ada kelas yang cocok dengan filter yang dipilih.
+        </p>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    // Toggle sidebar di layar HP
+    const btnToggleSidebar = document.getElementById('btnToggleSidebar');
+    const sidebarNav = document.getElementById('sidebarNav');
+    if (btnToggleSidebar && sidebarNav) {
+      btnToggleSidebar.addEventListener('click', () => {
+        sidebarNav.classList.toggle('hidden');
+      });
+    }
+
+    // Pilih hari di bar mingguan
+    const dayBtns = document.querySelectorAll('.day-btn');
+    const labelHariAktif = document.getElementById('labelHariAktif');
+    const jumlahKelas = document.getElementById('jumlahKelas');
+
+    dayBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        dayBtns.forEach((b) => {
+          const isActive = b === btn;
+          b.setAttribute('aria-pressed', String(isActive));
+          b.className = isActive
+            ? 'day-btn text-left rounded-xl bg-neutral-900 text-white px-4 py-4 transition'
+            : 'day-btn text-left rounded-xl bg-neutral-100 hover:bg-neutral-200/80 text-neutral-900 px-4 py-4 transition';
+          const dayText = b.querySelector('span');
+          if (dayText) {
+            dayText.className = isActive
+              ? 'block text-xs text-neutral-300'
+              : 'block text-xs text-neutral-600';
+          }
+        });
+        const total = document.querySelectorAll('.kelas-card:not(.hidden)').length;
+        labelHariAktif.innerHTML = `${btn.dataset.label} &bull; <span id="jumlahKelas">${total}</span> KELAS TERSEDIA`;
+      });
+    });
+
+    // Filter kategori, lokasi, dan level
+    const filterKategori = document.getElementById('filterKategori');
+    const filterLokasi = document.getElementById('filterLokasi');
+    const filterLevel = document.getElementById('filterLevel');
+    const kelasCards = document.querySelectorAll('.kelas-card');
+    const pesanKosong = document.getElementById('pesanKosong');
+
+    function applyFilters() {
+      const kat = filterKategori.value;
+      const lok = filterLokasi.value;
+      const lvl = filterLevel.value;
+      let visibleCount = 0;
+
+      kelasCards.forEach((card) => {
+        const matchKat = !kat || card.dataset.kategori === kat;
+        const matchLok = !lok || card.dataset.lokasi === lok;
+        const matchLvl = !lvl || card.dataset.level === lvl;
+        const show = matchKat && matchLok && matchLvl;
+
+        card.classList.toggle('hidden', !show);
+        if (show) visibleCount += 1;
+      });
+
+      const countEl = document.getElementById('jumlahKelas');
+      if (countEl) countEl.textContent = String(visibleCount);
+      pesanKosong.classList.toggle('hidden', visibleCount > 0);
+    }
+
+    [filterKategori, filterLokasi, filterLevel].forEach((sel) => {
+      sel.addEventListener('change', applyFilters);
+    });
+
+    // Toggle status Booking kelas sementara
+    const bookingCountEl = document.getElementById('bookingCount');
+    let bookingTotal = 2;
+
+    kelasCards.forEach((card) => {
+      const btn = card.querySelector('.btn-booking');
+      const statusText = card.querySelector('.status-text');
+      btn.addEventListener('click', () => {
+        const isBooked = card.dataset.booked === 'true';
+        if (!isBooked) {
+          card.dataset.booked = 'true';
+          card.classList.remove('bg-neutral-100');
+          card.classList.add('bg-neutral-200/85');
+          statusText.textContent = 'Booking terkonfirmasi';
+          statusText.className = 'status-text text-[10px] font-medium text-neutral-800';
+          btn.innerHTML = 'Lihat booking &rarr;';
+          btn.className = 'btn-booking w-full text-left sm:text-center px-4 py-3 rounded-lg text-neutral-900 hover:underline text-xs font-bold transition';
+          bookingTotal += 1;
+          bookingCountEl.textContent = String(bookingTotal);
+        } else {
+          const namaKelas = card.querySelector('h3').textContent.trim();
+          alert(`Booking untuk kelas "${namaKelas}" sudah terkonfirmasi.`);
+        }
+      });
+    });
+  </script>
+  <script src="js/data.js"></script>
+  <script src="js/frontend.js"></script>
+</body>
+</html>

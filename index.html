@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>uniFit — Grind • Grow • Gather</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased">
+
+  <!-- NAVBAR -->
+  <header class="w-full max-w-6xl mx-auto px-6 py-5 flex items-center justify-between gap-4">
+    <a href="index.html" class="flex items-center gap-3">
+      <span class="text-xl font-extrabold tracking-tight">uniFit</span>
+      <span class="hidden sm:inline text-[9px] tracking-[0.16em] text-neutral-500 uppercase">
+        GRIND &bull; GROW &bull; GATHER
+      </span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-700">
+      <a href="#tentang" class="hover:text-neutral-900 transition">Tentang UniFit</a>
+      <a href="#program" class="hover:text-neutral-900 transition">Program</a>
+      <a href="#membership" class="hover:text-neutral-900 transition">Membership</a>
+    </nav>
+
+    <div class="flex items-center gap-2.5">
+      <a
+        href="login.html"
+        class="px-5 py-2.5 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-sm font-semibold text-neutral-900 transition"
+      >
+        Masuk
+      </a>
+      <a
+        href="daftar.html"
+        class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-sm font-semibold text-white transition"
+      >
+        Mulai sekarang &#8599;
+      </a>
+    </div>
+  </header>
+
+  <main class="w-full max-w-6xl mx-auto px-6">
+
+    <!-- HERO SECTION -->
+    <section class="pt-8 pb-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <!-- Kiri: Teks -->
+      <div class="lg:col-span-6 space-y-6">
+        <p class="text-[11px] font-bold tracking-[0.08em] uppercase text-neutral-900">
+          Bukan cuma angkat beban, tapi bangun relasi dan kebiasaan baik.
+        </p>
+
+        <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight leading-[1.08] text-neutral-900">
+          Kuliah lancar,<br />
+          Badan semakin<br />
+          <span class="inline-block bg-neutral-300 px-2.5 py-0.5 mt-1">sehat &amp; bugar.</span>
+        </h1>
+
+        <p class="text-neutral-600 text-base leading-relaxed max-w-md">
+          Tumbuh lebih kuat, berkembang lebih baik bersama uniFit. Jadwal latihan fleksibel,
+          biaya ramah kantong, dan progres yang nyata setiap minggunya.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a
+            href="daftar.html"
+            class="px-6 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-sm font-semibold transition"
+          >
+            Gabung UniFit &#8599;
+          </a>
+          <a
+            href="promosi.html"
+            class="px-6 py-3 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-neutral-900 text-sm font-semibold transition"
+          >
+            Jelajahi program &rarr;
+          </a>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-5 text-xs font-medium text-neutral-600 pt-1">
+          <span>&#10003; Khusus mahasiswa</span>
+          <span>&#10003; Bebas biaya tambahan</span>
+        </div>
+      </div>
+
+      <!-- Kanan: Placeholder Foto + Floating Card -->
+      <div class="lg:col-span-6 relative">
+        <!-- Nanti ganti isi div ini dengan <img src="assets/hero.jpg" class="w-full aspect-[9/10] object-cover rounded-2xl" alt="UniFit" /> -->
+        <div
+          class="w-full aspect-[9/10] max-h-[580px] rounded-2xl bg-neutral-100 border border-neutral-300 flex flex-col items-center justify-center text-neutral-500"
+        >
+          <span class="text-sm font-semibold text-neutral-800">photo</span>
+          <span class="text-[11px] mt-1">&approx; 9:10 &bull; 586 &times; 650 px</span>
+        </div>
+
+        <!-- Floating Dark Card -->
+        <div
+          class="mt-4 sm:mt-0 sm:absolute sm:-left-6 sm:bottom-8 bg-neutral-900 text-white px-6 py-5 rounded-xl shadow-lg max-w-xs"
+        >
+          <p class="text-[9px] font-semibold tracking-[0.14em] uppercase text-neutral-300">
+            Dari mahasiswa, untuk mahasiswa
+          </p>
+          <p class="text-lg font-bold mt-1">Stronger together.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <section class="py-6">
+      <div class="bg-neutral-100 rounded-2xl px-8 py-7 grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div>
+          <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">2.400+</p>
+          <p class="text-xs text-neutral-600 mt-1">Mahasiswa aktif</p>
+        </div>
+        <div>
+          <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">12</p>
+          <p class="text-xs text-neutral-600 mt-1">Partner gym kampus</p>
+        </div>
+        <div>
+          <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">35+</p>
+          <p class="text-xs text-neutral-600 mt-1">Kelas setiap minggu</p>
+        </div>
+        <div>
+          <p class="text-2xl sm:text-3xl font-extrabold tracking-tight">4,9 / 5</p>
+          <p class="text-xs text-neutral-600 mt-1">Rating komunitas</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: TENTANG UNIFIT -->
+    <section id="tentang" class="py-16">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end mb-10">
+        <div class="md:col-span-7">
+          <p class="text-[11px] font-bold tracking-[0.08em] uppercase text-neutral-900 mb-3">
+            Fleksibel mengikuti jadwal kuliahmu!
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+            Sehat nggak harus<br class="hidden sm:block" />
+            mengorbankan jadwal.
+          </h2>
+        </div>
+        <div class="md:col-span-5">
+          <p class="text-sm text-neutral-600 leading-relaxed">
+            Mau latihan sebelum kelas pagi atau setelah ngampus sore? Di uniFit, jam latihanmu
+            sepenuhnya kamu yang atur.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-neutral-100 rounded-2xl p-7">
+          <p class="text-xs font-semibold text-neutral-500 mb-5">01</p>
+          <h3 class="text-lg font-bold mb-2">Tanpa perlu jago dulu</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">
+            Pemula atau sudah rutin, ada program yang pas untuk target dan waktumu.
+          </p>
+        </div>
+
+        <div class="bg-neutral-100 rounded-2xl p-7">
+          <p class="text-xs font-semibold text-neutral-500 mb-5">02</p>
+          <h3 class="text-lg font-bold mb-2">Biaya ramah di kantong</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">
+            Akses fasilitas premium dengan paket yang tetap aman untuk uang bulanan.
+          </p>
+        </div>
+
+        <div class="bg-neutral-100 rounded-2xl p-7">
+          <p class="text-xs font-semibold text-neutral-500 mb-5">03</p>
+          <h3 class="text-lg font-bold mb-2">Teman satu tujuan</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">
+            Ikut kelas, temukan gym buddy, dan saling dukung setiap langkah kecil.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: PROGRAM -->
+    <section id="program" class="py-12">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-[11px] font-bold tracking-[0.08em] uppercase text-neutral-900 mb-2">
+            Temukan gaya latihanmu!
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+            <span class="bg-neutral-200 px-2 py-0.5 inline-block">Beda prinsip, satu tujuan.</span>
+          </h2>
+        </div>
+
+        <a
+          href="promosi.html"
+          class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-xs font-semibold transition w-fit"
+        >
+          Promo Mahasiswa &rarr;
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article>
+          <!-- Nanti ganti dengan <img src="assets/strength.jpg" class="w-full aspect-[2/1] object-cover rounded-2xl" alt="Strength & conditioning" /> -->
+          <div
+            class="w-full aspect-[2/1] rounded-2xl bg-neutral-100 border border-neutral-300 flex flex-col items-center justify-center text-neutral-500"
+          >
+            <span class="text-sm font-semibold text-neutral-800">photo</span>
+            <span class="text-[11px] mt-1">&approx; 2:1 &bull; 646 &times; 320 px</span>
+          </div>
+          <h3 class="text-xl font-bold mt-4">Strength &amp; conditioning</h3>
+          <p class="text-sm text-neutral-600 mt-1">
+            Bangun kekuatan dan stamina secara bertahap di setiap sesi.
+          </p>
+        </article>
+
+        <article>
+          <!-- Nanti ganti dengan <img src="assets/stretch.jpg" class="w-full aspect-[2/1] object-cover rounded-2xl" alt="Move, stretch, recharge" /> -->
+          <div
+            class="w-full aspect-[2/1] rounded-2xl bg-neutral-100 border border-neutral-300 flex flex-col items-center justify-center text-neutral-500"
+          >
+            <span class="text-sm font-semibold text-neutral-800">photo</span>
+            <span class="text-[11px] mt-1">&approx; 2:1 &bull; 642 &times; 320 px</span>
+          </div>
+          <h3 class="text-xl font-bold mt-4">Move, stretch, recharge</h3>
+          <p class="text-sm text-neutral-600 mt-1">
+            Pulihkan energi setelah jadwal kuliah yang padat.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section id="membership" class="py-12">
+      <div
+        class="bg-neutral-900 text-white rounded-3xl px-8 sm:px-12 py-10 sm:py-12 flex flex-col md:flex-row md:items-center justify-between gap-6"
+      >
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+            Gak perlu jago,<br />
+            yang penting
+            <span class="inline-block bg-neutral-500 px-2.5 py-0.5 mt-1">mulai aja dulu!</span>
+          </h2>
+          <p class="text-sm text-neutral-300 mt-3">
+            Mulai Rp99.000/bulan khusus mahasiswa aktif.
+          </p>
+        </div>
+
+        <a
+          href="daftar.html"
+          class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-neutral-100 hover:bg-white text-neutral-900 text-sm font-semibold transition w-fit"
+        >
+          Lihat membership &#8599;
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full max-w-6xl mx-auto px-6 pt-6 pb-10 mt-6 border-t border-neutral-100">
+    <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-10 mb-5">
+      <span class="text-lg font-extrabold tracking-tight">uniFit</span>
+      <span class="text-xs text-neutral-600">Tumbuh lebih kuat, melangkah lebih jauh.</span>
+    </div>
+
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <p class="text-[11px] text-neutral-500">
+        &copy; Kelompok 16 &bull; 2026 UniFit. Dari mahasiswa untuk mahasiswa.
+      </p>
+
+      <a
+        href="admin/paket.html"
+        class="inline-flex items-center justify-center px-4 py-2 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-[11px] font-semibold text-neutral-900 transition w-fit"
+      >
+        Panel admin &bull; Demo &#8599;
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/frontend.js"></script>
+</body>
+</html>

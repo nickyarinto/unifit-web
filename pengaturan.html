@@ -633,6 +633,8 @@
     document.querySelectorAll('.btn-logout').forEach((btn) => {
       btn.addEventListener('click', () => {
         if (confirm('Keluar dari akun uniFit?')) {
+          localStorage.removeItem('unifit_session');
+          sessionStorage.removeItem('unifit_session');
           window.location.href = 'login.html';
         }
       });
@@ -640,5 +642,6 @@
   </script>
   <script src="js/data.js"></script>
   <script src="js/frontend.js"></script>
+<script src="js/user.js"></script>
 </body>
 </html>

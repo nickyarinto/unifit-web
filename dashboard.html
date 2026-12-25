@@ -178,7 +178,7 @@
         <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
           <div>
             <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-neutral-900">
-              Halo User, siap lanjutin
+              Halo <span id="sapaNama">User</span>, siap lanjutin
               <span class="inline-block bg-neutral-300/80 px-2 py-0.5">progresmu?</span>
             </h1>
             <p class="mt-2">
@@ -213,7 +213,7 @@
           </div>
 
           <div class="flex items-center gap-1.5 text-xs text-neutral-200 mt-5">
-            <span>Weekly streak: 3 of 4 sessions</span>
+            <span id="streakTeks">Weekly streak: 3 of 4 sessions</span>
             <svg
               class="w-3.5 h-3.5 text-white shrink-0"
               viewBox="0 0 24 24"
@@ -246,7 +246,7 @@
       <section class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
         <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
           <p class="text-[11px] text-neutral-600">Sesi bulan ini</p>
-          <p class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">12</p>
+          <p id="sesiBulan" class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">12</p>
           <p class="text-[10px] text-neutral-500 mt-2">&uarr; 4 dari bulan lalu</p>
         </div>
 
@@ -258,7 +258,7 @@
 
         <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
           <p class="text-[11px] text-neutral-600">Menit aktif</p>
-          <p class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">540</p>
+          <p id="menitAktif" class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">540</p>
           <p class="text-[10px] text-neutral-500 mt-2">Target 600 menit</p>
         </div>
 
@@ -409,5 +409,6 @@
   </script>
   <script src="js/data.js"></script>
   <script src="js/frontend.js"></script>
+<script src="js/user.js"></script>
 </body>
 </html>

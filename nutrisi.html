@@ -196,7 +196,7 @@
           <p id="kaloriValue" class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">
             1.650
           </p>
-          <p class="text-[10px] text-neutral-500 mt-1.5">/ 2.200 kcal</p>
+          <p class="text-[10px] text-neutral-500 mt-1.5" id="kaloriTarget">/ 2.200 kcal</p>
           <div class="w-full h-1 rounded-full bg-neutral-300 mt-4 overflow-hidden">
             <div id="kaloriBar" class="h-full rounded-full bg-neutral-900 transition-all" style="width: 75%"></div>
           </div>
@@ -337,7 +337,7 @@
               1,5
             </p>
             <p class="text-[11px] text-neutral-600 mt-1.5">
-              / 2,5 liter &bull; target harian
+              / <span id="airTarget">2,5</span> liter &bull; target harian
             </p>
 
             <!-- 10 Bar Gelas Air (250 ml / gelas) -->
@@ -424,10 +424,22 @@
 
     // Tracker hidrasi interaktif (250 ml per gelas, target 10 gelas / 2,5 L)
     let gelasTerpenuhi = 6;
-    const totalGelas = 10;
+    // target dari Pengaturan
+    let pref = {};
+    try { pref = JSON.parse(localStorage.getItem('unifit_settings')) || {}; } catch {}
+    const targetKalori = Number(pref.targetKalori) || 2200;
+    const targetAir = Number(pref.targetAir) || 2.5;
+    const totalGelas = Math.round(targetAir * 4);
+    gelasTerpenuhi = Math.min(gelasTerpenuhi, totalGelas);
     const literValue = document.getElementById('literValue');
     const gelasText = document.getElementById('gelasText');
-    const waterBars = document.querySelectorAll('#waterBars span');
+    const wadah = document.getElementById('waterBars');
+    wadah.style.gridTemplateColumns = `repeat(${totalGelas}, minmax(0, 1fr))`;
+    wadah.innerHTML = Array.from({ length: totalGelas }, (_, i) =>
+      `<span class="h-12 rounded-md ${i < gelasTerpenuhi ? 'bg-neutral-900' : 'bg-neutral-300'}"></span>`).join('');
+    const waterBars = wadah.querySelectorAll('span');
+    document.getElementById('airTarget').textContent = targetAir.toLocaleString('id-ID');
+    document.getElementById('gelasText').textContent = `${gelasTerpenuhi} dari ${totalGelas} gelas terpenuhi`;
     const btnTambahAir = document.getElementById('btnTambahAir');
 
     btnTambahAir?.addEventListener('click', () => {
@@ -461,6 +473,8 @@
 
     let kaloriTotal = 1650;
     let kaloriMalamSebelumnya = 0;
+    document.getElementById('kaloriTarget').textContent = `/ ${targetKalori.toLocaleString('id-ID')} kcal`;
+    kaloriBar.style.width = `${Math.min(100, Math.round((kaloriTotal / targetKalori) * 100))}%`;
 
     function toggleFormMalam() {
       formCatatMalam.classList.toggle('hidden');
@@ -484,11 +498,12 @@
       kaloriTotal = kaloriTotal - kaloriMalamSebelumnya + kcal;
       kaloriMalamSebelumnya = kcal;
       kaloriValue.textContent = kaloriTotal.toLocaleString('id-ID');
-      kaloriBar.style.width = `${Math.min(100, Math.round((kaloriTotal / 2200) * 100))}%`;
+      kaloriBar.style.width = `${Math.min(100, Math.round((kaloriTotal / targetKalori) * 100))}%`;
       formCatatMalam.classList.add('hidden');
     });
   </script>
   <script src="js/data.js"></script>
   <script src="js/frontend.js"></script>
+<script src="js/user.js"></script>
 </body>
 </html>

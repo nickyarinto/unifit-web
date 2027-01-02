@@ -250,6 +250,7 @@
         <!-- Notif 1 (Unread - Kelas) -->
         <article
           class="notif-item bg-sky ring-1 ring-sage/70 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          data-id="notif-1"
           data-category="kelas"
           data-read="false"
         >
@@ -290,6 +291,7 @@
         <!-- Notif 2 (Unread - Nutrisi / Program) -->
         <article
           class="notif-item bg-sky ring-1 ring-sage/70 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          data-id="notif-2"
           data-category="program"
           data-read="false"
         >
@@ -330,6 +332,7 @@
         <!-- Notif 3 (Unread - Membership) -->
         <article
           class="notif-item bg-sky ring-1 ring-sage/70 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          data-id="notif-3"
           data-category="membership"
           data-read="false"
         >
@@ -370,6 +373,7 @@
         <!-- Notif 4 (Sudah dibaca - Program) -->
         <article
           class="notif-item bg-mist rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          data-id="notif-4"
           data-category="program"
           data-read="true"
         >
@@ -404,6 +408,7 @@
         <!-- Notif 5 (Sudah dibaca - Kelas) -->
         <article
           class="notif-item bg-mist rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          data-id="notif-5"
           data-category="kelas"
           data-read="true"
         >
@@ -463,15 +468,36 @@
     const pesanKosong = document.getElementById('pesanKosong');
     const btnBacaSemua = document.getElementById('btnBacaSemua');
 
+    const STORAGE_READ_KEY = 'unifit_read_notifs';
+    const STORAGE_COUNT_KEY = 'unifit_unread_count';
+
     let activeFilter = 'semua';
+
+    function getReadIds() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_READ_KEY)) || [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveReadId(id) {
+      if (!id) return;
+      const readIds = getReadIds();
+      if (!readIds.includes(id)) {
+        readIds.push(id);
+        localStorage.setItem(STORAGE_READ_KEY, JSON.stringify(readIds));
+      }
+    }
 
     function updateUnreadCounts() {
       const unread = document.querySelectorAll('.notif-item[data-read="false"]').length;
       if (notifBadgeCount) notifBadgeCount.textContent = String(unread);
       if (unreadTabCount) unreadTabCount.textContent = String(unread);
+      localStorage.setItem(STORAGE_COUNT_KEY, String(unread));
     }
 
-    function markItemAsRead(item) {
+    function markItemAsRead(item, shouldSave = true) {
       if (item.dataset.read === 'true') return;
       item.dataset.read = 'true';
       item.classList.remove('bg-sky', 'ring-1', 'ring-sage/70');
@@ -490,6 +516,10 @@
       if (title) {
         title.classList.remove('font-bold');
         title.classList.add('font-semibold');
+      }
+
+      if (shouldSave) {
+        saveReadId(item.dataset.id);
       }
 
       updateUnreadCounts();
@@ -520,6 +550,15 @@
       if (pesanKosong) pesanKosong.classList.toggle('hidden', visibleCount > 0);
     }
 
+    // Muat status dibaca yang tersimpan di localStorage saat halaman dibuka
+    const savedReadIds = getReadIds();
+    notifItems.forEach((item) => {
+      if (savedReadIds.includes(item.dataset.id)) {
+        markItemAsRead(item, false);
+      }
+    });
+    updateUnreadCounts();
+
     // Filter tab
     filterBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -537,11 +576,11 @@
 
     // Tombol tandai per item & semua
     notifItems.forEach((item) => {
-      item.querySelector('.btn-tandai')?.addEventListener('click', () => markItemAsRead(item));
+      item.querySelector('.btn-tandai')?.addEventListener('click', () => markItemAsRead(item, true));
     });
 
     btnBacaSemua?.addEventListener('click', () => {
-      notifItems.forEach((item) => markItemAsRead(item));
+      notifItems.forEach((item) => markItemAsRead(item, true));
     });
 
     // Pencarian live
@@ -549,5 +588,6 @@
   </script>
   <script src="js/data.js"></script>
   <script src="js/frontend.js"></script>
+  <script src="js/user.js"></script>
 </body>
 </html>

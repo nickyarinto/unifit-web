@@ -18,23 +18,36 @@
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
           },
+          colors: {
+            cream: '#FBF9F4',
+            sidebar: '#E3ECE8',
+            pine: '#354F47',
+            'pine-dark': '#2A4039',
+            'pine-soft': '#6C837A',
+            sage: '#C8D8CE',
+            mist: '#E9EFEA',
+            sand: '#EAE0D0',
+            sky: '#DCE7EE',
+            ink: '#1F2D28',
+            'ink-muted': '#55635D',
+          },
         },
       },
     };
   </script>
 </head>
-<body class="bg-white text-neutral-900 font-sans antialiased">
+<body class="bg-cream text-ink font-sans antialiased">
 
   <div class="min-h-screen flex flex-col lg:flex-row">
 
     <!-- SIDEBAR -->
-    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-neutral-100 px-6 py-7 flex flex-col justify-between">
+    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-sidebar px-6 py-7 flex flex-col justify-between">
       <div>
         <!-- Brand -->
         <div class="flex items-center justify-between lg:block mb-9">
           <a href="index.html" class="block w-fit">
-            <span class="block text-2xl font-extrabold tracking-tight leading-none">uniFit</span>
-            <span class="block text-[9px] font-medium tracking-[0.08em] uppercase text-neutral-600 mt-1.5">
+            <span class="block text-2xl font-extrabold tracking-tight leading-none text-pine">uniFit</span>
+            <span class="block text-[9px] font-medium tracking-[0.08em] uppercase text-ink-muted mt-1.5">
               Student Fitness Club
             </span>
           </a>
@@ -42,7 +55,7 @@
           <button
             type="button"
             id="btnToggleSidebar"
-            class="lg:hidden px-3 py-1.5 rounded-lg bg-neutral-200 text-xs font-semibold text-neutral-900"
+            class="lg:hidden px-3 py-1.5 rounded-lg bg-sage/70 text-xs font-semibold text-ink"
           >
             Menu
           </button>
@@ -50,64 +63,64 @@
 
         <!-- Navigasi -->
         <div id="sidebarNav" class="hidden lg:block">
-          <p class="text-[9px] font-bold tracking-[0.08em] uppercase text-neutral-500 px-3 mb-3">
+          <p class="text-[9px] font-bold tracking-[0.08em] uppercase text-ink-muted px-3 mb-3">
             Workspace
           </p>
 
-          <nav class="space-y-1">
+          <nav class="space-y-1.5">
             <a
               href="dashboard.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">01</span>
+              <span class="text-[10px] text-ink-muted w-4">01</span>
               <span>Dashboard</span>
             </a>
 
             <a
               href="membership.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">02</span>
+              <span class="text-[10px] text-ink-muted w-4">02</span>
               <span>Membership</span>
             </a>
 
             <a
               href="program.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">03</span>
+              <span class="text-[10px] text-ink-muted w-4">03</span>
               <span>Program latihan</span>
             </a>
 
             <a
               href="jadwal.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">04</span>
+              <span class="text-[10px] text-ink-muted w-4">04</span>
               <span>Jadwal kelas</span>
             </a>
 
             <a
               href="nutrisi.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">05</span>
+              <span class="text-[10px] text-ink-muted w-4">05</span>
               <span>Nutrisi</span>
             </a>
 
             <a
               href="notifikasi.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-neutral-900 text-white text-xs font-semibold transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-pine text-white text-xs font-semibold transition"
             >
-              <span class="text-[10px] font-medium text-neutral-300 w-4">06</span>
+              <span class="text-[10px] font-medium text-white/75 w-4">06</span>
               <span>Notifikasi</span>
             </a>
 
             <a
               href="pengaturan.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">07</span>
+              <span class="text-[10px] text-ink-muted w-4">07</span>
               <span>Pengaturan</span>
             </a>
           </nav>
@@ -115,17 +128,17 @@
       </div>
 
       <!-- Kartu Promo Bawah -->
-      <div class="hidden lg:block bg-neutral-200/90 rounded-2xl p-5 mt-10">
-        <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-800">
+      <div class="hidden lg:block bg-sand rounded-2xl p-5 mt-10">
+        <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-pine">
           Student Pro
         </p>
-        <p class="text-lg font-extrabold tracking-tight leading-snug text-neutral-900 mt-2">
+        <p class="text-lg font-extrabold tracking-tight leading-snug text-ink mt-2">
           Lebih kuat,<br />
           lebih hemat.
         </p>
         <a
           href="membership.html"
-          class="inline-flex items-center gap-1 text-[11px] font-medium text-neutral-800 hover:text-neutral-900 hover:underline mt-4"
+          class="inline-flex items-center gap-1 text-[11px] font-medium text-ink hover:text-pine hover:underline mt-4"
         >
           Kelola membership &rarr;
         </a>
@@ -137,7 +150,7 @@
 
       <!-- Top Bar -->
       <header class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <h2 class="text-sm font-bold text-neutral-900">Pusat notifikasi</h2>
+        <h2 class="text-sm font-bold text-ink">Pusat notifikasi</h2>
 
         <div class="flex flex-wrap items-center gap-3">
           <div class="relative flex-1 sm:flex-none">
@@ -145,23 +158,23 @@
               type="search"
               id="inputCari"
               placeholder="Cari kelas, program, bantuan..."
-              class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-neutral-100 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+              class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-mist text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine focus:bg-white transition"
             />
           </div>
 
           <a
             href="notifikasi.html"
-            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-xs font-medium text-neutral-800 transition"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-mist hover:bg-sage/60 text-xs font-medium text-ink transition"
           >
             <span>Notifikasi</span>
-            <span id="notifBadgeCount" class="font-bold text-neutral-900">3</span>
+            <span id="notifBadgeCount" class="font-bold text-pine">3</span>
           </a>
 
           <div class="pl-1 text-left">
-            <p id="userName" class="text-xs font-bold text-neutral-900 leading-tight">
+            <p id="userName" class="text-xs font-bold text-ink leading-tight">
               Nama Pengguna
             </p>
-            <p id="userCampus" class="text-[10px] text-neutral-500 leading-tight mt-0.5">
+            <p id="userCampus" class="text-[10px] text-ink-muted leading-tight mt-0.5">
               Asal Instansi &#10003;
             </p>
           </div>
@@ -171,13 +184,13 @@
       <!-- Intro Headline & Aksi -->
       <section class="pt-1 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div class="space-y-3">
-          <p class="text-[11px] text-neutral-600">
+          <p class="text-[11px] text-ink-muted">
             Pusat
-            <span class="inline-block bg-neutral-300/75 px-1.5 py-0.5 text-neutral-900">info dan update</span>
+            <span class="inline-block bg-sage/60 px-1.5 py-0.5 text-ink">info dan update</span>
             terbaru uniFit.
           </p>
 
-          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-neutral-900">
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-ink">
             Semua kabarmu, di satu tempat.
           </h1>
         </div>
@@ -185,7 +198,7 @@
         <button
           type="button"
           id="btnBacaSemua"
-          class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition w-fit shrink-0"
+          class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-semibold transition w-fit shrink-0"
         >
           Tandai semua dibaca
         </button>
@@ -198,7 +211,7 @@
           data-filter="semua"
           role="tab"
           aria-selected="true"
-          class="filter-btn px-4 py-2 rounded-lg bg-neutral-900 text-white text-xs font-semibold transition"
+          class="filter-btn px-4 py-2 rounded-lg bg-pine text-white text-xs font-semibold transition"
         >
           Semua
         </button>
@@ -207,7 +220,7 @@
           data-filter="unread"
           role="tab"
           aria-selected="false"
-          class="filter-btn px-4 py-2 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-medium transition"
+          class="filter-btn px-4 py-2 rounded-lg bg-mist hover:bg-sage/60 text-ink text-xs font-medium transition"
         >
           Belum dibaca (<span id="unreadTabCount">3</span>)
         </button>
@@ -216,7 +229,7 @@
           data-filter="kelas"
           role="tab"
           aria-selected="false"
-          class="filter-btn px-4 py-2 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-medium transition"
+          class="filter-btn px-4 py-2 rounded-lg bg-mist hover:bg-sage/60 text-ink text-xs font-medium transition"
         >
           Kelas
         </button>
@@ -225,7 +238,7 @@
           data-filter="membership"
           role="tab"
           aria-selected="false"
-          class="filter-btn px-4 py-2 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-medium transition"
+          class="filter-btn px-4 py-2 rounded-lg bg-mist hover:bg-sage/60 text-ink text-xs font-medium transition"
         >
           Membership
         </button>
@@ -236,23 +249,23 @@
 
         <!-- Notif 1 (Unread - Kelas) -->
         <article
-          class="notif-item bg-neutral-200/80 ring-1 ring-neutral-300 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          class="notif-item bg-sky ring-1 ring-sage/70 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
           data-category="kelas"
           data-read="false"
         >
           <div class="flex items-start gap-4 min-w-0">
-            <span class="notif-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-neutral-900 shrink-0" aria-hidden="true"></span>
+            <span class="notif-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-pine shrink-0" aria-hidden="true"></span>
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-2 mb-1">
-                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-white px-2 py-0.5 rounded text-neutral-900">
+                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-white/80 px-2 py-0.5 rounded text-pine">
                   Kelas
                 </span>
-                <span class="text-[10px] text-neutral-600">Hari ini &bull; 10 menit lalu</span>
+                <span class="text-[10px] text-ink-muted">Hari ini &bull; 10 menit lalu</span>
               </div>
-              <h3 class="text-sm font-bold text-neutral-900">
+              <h3 class="text-sm font-bold text-ink">
                 Pengingat kelas: Full body circuit
               </h3>
-              <p class="text-xs text-neutral-700 mt-1 leading-relaxed">
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">
                 Sesi dimulai pukul 16.00 di Studio A bersama Coach Raka. Datang 10 menit lebih awal untuk pemanasan.
               </p>
             </div>
@@ -261,13 +274,13 @@
           <div class="flex items-center gap-3 sm:shrink-0 pl-6 sm:pl-0">
             <a
               href="jadwal.html"
-              class="px-4 py-2 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-[11px] font-semibold transition"
+              class="px-4 py-2 rounded-lg bg-pine hover:bg-pine-dark text-white text-[11px] font-semibold transition"
             >
               Lihat jadwal
             </a>
             <button
               type="button"
-              class="btn-tandai text-[11px] font-bold text-neutral-800 hover:text-neutral-900 hover:underline"
+              class="btn-tandai text-[11px] font-bold text-pine hover:underline"
             >
               Tandai dibaca
             </button>
@@ -276,23 +289,23 @@
 
         <!-- Notif 2 (Unread - Nutrisi / Program) -->
         <article
-          class="notif-item bg-neutral-200/80 ring-1 ring-neutral-300 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          class="notif-item bg-sky ring-1 ring-sage/70 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
           data-category="program"
           data-read="false"
         >
           <div class="flex items-start gap-4 min-w-0">
-            <span class="notif-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-neutral-900 shrink-0" aria-hidden="true"></span>
+            <span class="notif-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-pine shrink-0" aria-hidden="true"></span>
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-2 mb-1">
-                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-white px-2 py-0.5 rounded text-neutral-900">
+                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-white/80 px-2 py-0.5 rounded text-pine">
                   Hidrasi
                 </span>
-                <span class="text-[10px] text-neutral-600">Hari ini &bull; 1 jam lalu</span>
+                <span class="text-[10px] text-ink-muted">Hari ini &bull; 1 jam lalu</span>
               </div>
-              <h3 class="text-sm font-bold text-neutral-900">
+              <h3 class="text-sm font-bold text-ink">
                 Yuk tambah 4 gelas air lagi!
               </h3>
-              <p class="text-xs text-neutral-700 mt-1 leading-relaxed">
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">
                 Asupan airmu baru 1,5 dari 2,5 liter hari ini. Jangan lupa minum sebelum kelas sore dimulai.
               </p>
             </div>
@@ -301,13 +314,13 @@
           <div class="flex items-center gap-3 sm:shrink-0 pl-6 sm:pl-0">
             <a
               href="nutrisi.html"
-              class="px-4 py-2 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-[11px] font-semibold transition"
+              class="px-4 py-2 rounded-lg bg-pine hover:bg-pine-dark text-white text-[11px] font-semibold transition"
             >
               Buka nutrisi
             </a>
             <button
               type="button"
-              class="btn-tandai text-[11px] font-bold text-neutral-800 hover:text-neutral-900 hover:underline"
+              class="btn-tandai text-[11px] font-bold text-pine hover:underline"
             >
               Tandai dibaca
             </button>
@@ -316,23 +329,23 @@
 
         <!-- Notif 3 (Unread - Membership) -->
         <article
-          class="notif-item bg-neutral-200/80 ring-1 ring-neutral-300 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          class="notif-item bg-sky ring-1 ring-sage/70 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
           data-category="membership"
           data-read="false"
         >
           <div class="flex items-start gap-4 min-w-0">
-            <span class="notif-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-neutral-900 shrink-0" aria-hidden="true"></span>
+            <span class="notif-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-pine shrink-0" aria-hidden="true"></span>
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-2 mb-1">
-                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-white px-2 py-0.5 rounded text-neutral-900">
+                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-white/80 px-2 py-0.5 rounded text-pine">
                   Membership
                 </span>
-                <span class="text-[10px] text-neutral-600">21 Des 2026</span>
+                <span class="text-[10px] text-ink-muted">21 Des 2026</span>
               </div>
-              <h3 class="text-sm font-bold text-neutral-900">
+              <h3 class="text-sm font-bold text-ink">
                 Pembayaran Student Pro berhasil
               </h3>
-              <p class="text-xs text-neutral-700 mt-1 leading-relaxed">
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">
                 Langgananmu aktif hingga 21 Januari 2027 (Rp149.000 &bull; QRIS). Invoice siap diunduh di halaman Membership.
               </p>
             </div>
@@ -341,13 +354,13 @@
           <div class="flex items-center gap-3 sm:shrink-0 pl-6 sm:pl-0">
             <a
               href="membership.html"
-              class="px-4 py-2 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-[11px] font-semibold transition"
+              class="px-4 py-2 rounded-lg bg-pine hover:bg-pine-dark text-white text-[11px] font-semibold transition"
             >
               Cek paket
             </a>
             <button
               type="button"
-              class="btn-tandai text-[11px] font-bold text-neutral-800 hover:text-neutral-900 hover:underline"
+              class="btn-tandai text-[11px] font-bold text-pine hover:underline"
             >
               Tandai dibaca
             </button>
@@ -356,7 +369,7 @@
 
         <!-- Notif 4 (Sudah dibaca - Program) -->
         <article
-          class="notif-item bg-neutral-100 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          class="notif-item bg-mist rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
           data-category="program"
           data-read="true"
         >
@@ -364,15 +377,15 @@
             <span class="notif-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-transparent shrink-0" aria-hidden="true"></span>
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-2 mb-1">
-                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-neutral-200 px-2 py-0.5 rounded text-neutral-700">
+                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-sage/60 px-2 py-0.5 rounded text-ink">
                   Program
                 </span>
-                <span class="text-[10px] text-neutral-500">20 Des 2026</span>
+                <span class="text-[10px] text-ink-muted">20 Des 2026</span>
               </div>
-              <h3 class="text-sm font-semibold text-neutral-800">
+              <h3 class="text-sm font-semibold text-ink">
                 Streak mingguan tercapai: 7 hari!
               </h3>
-              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">
                 Keren! Kamu sudah menyelesaikan 9 dari 24 sesi pada program Own every semester.
               </p>
             </div>
@@ -381,7 +394,7 @@
           <div class="flex items-center gap-3 sm:shrink-0 pl-6 sm:pl-0">
             <a
               href="program.html"
-              class="text-[11px] font-semibold text-neutral-700 hover:text-neutral-900 hover:underline"
+              class="text-[11px] font-semibold text-pine hover:underline"
             >
               Lanjut latihan &rarr;
             </a>
@@ -390,7 +403,7 @@
 
         <!-- Notif 5 (Sudah dibaca - Kelas) -->
         <article
-          class="notif-item bg-neutral-100 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
+          class="notif-item bg-mist rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition"
           data-category="kelas"
           data-read="true"
         >
@@ -398,15 +411,15 @@
             <span class="notif-dot mt-1.5 w-2.5 h-2.5 rounded-full bg-transparent shrink-0" aria-hidden="true"></span>
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-2 mb-1">
-                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-neutral-200 px-2 py-0.5 rounded text-neutral-700">
+                <span class="text-[9px] font-bold tracking-[0.06em] uppercase bg-sage/60 px-2 py-0.5 rounded text-ink">
                   Kelas
                 </span>
-                <span class="text-[10px] text-neutral-500">18 Des 2026</span>
+                <span class="text-[10px] text-ink-muted">18 Des 2026</span>
               </div>
-              <h3 class="text-sm font-semibold text-neutral-800">
+              <h3 class="text-sm font-semibold text-ink">
                 Slot baru tersedia: Morning yoga
               </h3>
-              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+              <p class="text-xs text-ink-muted mt-1 leading-relaxed">
                 Sisa 8 slot untuk kelas Morning yoga di Studio B bersama Coach Nadya.
               </p>
             </div>
@@ -415,7 +428,7 @@
           <div class="flex items-center gap-3 sm:shrink-0 pl-6 sm:pl-0">
             <a
               href="jadwal.html"
-              class="text-[11px] font-semibold text-neutral-700 hover:text-neutral-900 hover:underline"
+              class="text-[11px] font-semibold text-pine hover:underline"
             >
               Lihat kelas &rarr;
             </a>
@@ -424,7 +437,7 @@
 
       </section>
 
-      <p id="pesanKosong" class="hidden text-center text-xs text-neutral-500 bg-neutral-100 rounded-2xl py-10">
+      <p id="pesanKosong" class="hidden text-center text-xs text-ink-muted bg-mist rounded-2xl py-10">
         Tidak ada notifikasi yang sesuai dengan filter atau pencarianmu.
       </p>
 
@@ -461,12 +474,12 @@
     function markItemAsRead(item) {
       if (item.dataset.read === 'true') return;
       item.dataset.read = 'true';
-      item.classList.remove('bg-neutral-200/80', 'ring-1', 'ring-neutral-300');
-      item.classList.add('bg-neutral-100');
+      item.classList.remove('bg-sky', 'ring-1', 'ring-sage/70');
+      item.classList.add('bg-mist');
 
       const dot = item.querySelector('.notif-dot');
       if (dot) {
-        dot.classList.remove('bg-neutral-900');
+        dot.classList.remove('bg-pine');
         dot.classList.add('bg-transparent');
       }
 
@@ -475,8 +488,8 @@
 
       const title = item.querySelector('h3');
       if (title) {
-        title.classList.remove('font-bold', 'text-neutral-900');
-        title.classList.add('font-semibold', 'text-neutral-800');
+        title.classList.remove('font-bold');
+        title.classList.add('font-semibold');
       }
 
       updateUnreadCounts();
@@ -515,8 +528,8 @@
           const active = b === btn;
           b.setAttribute('aria-selected', String(active));
           b.className = active
-            ? 'filter-btn px-4 py-2 rounded-lg bg-neutral-900 text-white text-xs font-semibold transition'
-            : 'filter-btn px-4 py-2 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-neutral-700 text-xs font-medium transition';
+            ? 'filter-btn px-4 py-2 rounded-lg bg-pine text-white text-xs font-semibold transition'
+            : 'filter-btn px-4 py-2 rounded-lg bg-mist hover:bg-sage/60 text-ink text-xs font-medium transition';
         });
         applyFilters();
       });

@@ -18,25 +18,39 @@
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
           },
+          colors: {
+            cream: '#FBF9F4',
+            sidebar: '#E3ECE8',
+            pine: '#354F47',
+            'pine-dark': '#2A4039',
+            'pine-soft': '#6C837A',
+            sage: '#C8D8CE',
+            mist: '#E9EFEA',
+            sand: '#EAE0D0',
+            sky: '#DCE7EE',
+            ink: '#1F2D28',
+            'ink-muted': '#55635D',
+          },
         },
       },
     };
   </script>
 </head>
-<body class="bg-white text-neutral-900 font-sans antialiased">
+<body class="bg-cream text-ink font-sans antialiased">
 
   <div class="min-h-screen max-w-6xl mx-auto px-6 py-7 flex flex-col justify-between gap-10">
 
     <!-- HEADER -->
     <header class="flex items-center justify-between gap-4">
-      <a href="index.html" class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900">
-        uniFit <span class="font-semibold text-neutral-700 mx-1">/</span>
+      <a href="index.html" class="text-base sm:text-lg font-extrabold tracking-tight text-ink">
+        <span class="text-pine">uniFit</span>
+        <span class="font-semibold text-ink-muted mx-1">/</span>
         <span class="font-bold">Jelajahi layanan</span>
       </a>
 
       <a
         href="index.html"
-        class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition shrink-0"
+        class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-white/70 border border-sage hover:bg-mist text-xs font-bold text-ink transition shrink-0"
       >
         &larr; Kembali ke beranda
       </a>
@@ -52,38 +66,37 @@
           data-slide="0"
         >
           <div class="lg:col-span-6">
-            <!-- Nanti ganti isi div ini dengan <img src="assets/promo-strength.jpg" class="w-full aspect-[4/3] object-cover rounded-2xl" alt="Latihan kekuatan di gym" /> -->
-            <div class="w-full aspect-[4/3] rounded-2xl bg-neutral-100 border border-neutral-300 flex flex-col items-center justify-center text-center px-6">
-              <span class="text-xl font-bold text-neutral-900">photo</span>
-              <span class="text-xs text-neutral-500 mt-1.5">&approx; 4:3 &bull; 520 &times; 380 px</span>
-              <span class="text-xs text-neutral-600 mt-1">Latihan kekuatan di gym</span>
-            </div>
+            <img
+              src="assets/Jelajahi_Latihan (admin 1).png"
+              alt="Latihan kekuatan di gym"
+              class="w-full aspect-[4/3] object-cover rounded-2xl border border-sage/60"
+            />
           </div>
 
           <div class="lg:col-span-6 space-y-4">
-            <p class="text-[11px] font-bold tracking-[0.06em] uppercase text-neutral-700">
+            <p class="text-[11px] font-bold tracking-[0.06em] uppercase text-pine">
               01 / Program latihan
             </p>
-            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-neutral-900">
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-ink">
               Strength &amp; conditioning
             </h1>
-            <p class="text-sm sm:text-base text-neutral-600 leading-relaxed max-w-md">
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed max-w-md">
               Bawa energi baru ke ruang kelas lewat rutinitas latihan yang pas buatmu.
             </p>
-            <p class="text-xs font-bold text-neutral-900 pt-1">
+            <p class="text-xs font-bold text-ink pt-1">
               Ramah untuk pemula, tepat untuk yang sudah terbiasa
             </p>
 
             <div class="flex flex-wrap items-center gap-3 pt-2">
               <a
                 href="daftar.html"
-                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-semibold transition"
               >
                 Daftar mahasiswa &rarr;
               </a>
               <button
                 type="button"
-                class="btn-open-preview inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+                class="btn-open-preview inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg bg-white/70 border border-sage hover:bg-mist text-ink text-xs font-bold transition"
               >
                 <span aria-hidden="true">&#9654;</span> Pratinjau UniFit
               </button>
@@ -97,38 +110,37 @@
           data-slide="1"
         >
           <div class="lg:col-span-6">
-            <!-- Nanti ganti isi div ini dengan <img src="assets/promo-yoga.jpg" class="w-full aspect-[4/3] object-cover rounded-2xl" alt="Yoga bersama komunitas" /> -->
-            <div class="w-full aspect-[4/3] rounded-2xl bg-neutral-100 border border-neutral-300 flex flex-col items-center justify-center text-center px-6">
-              <span class="text-xl font-bold text-neutral-900">photo</span>
-              <span class="text-xs text-neutral-500 mt-1.5">&approx; 4:3 &bull; 520 &times; 380 px</span>
-              <span class="text-xs text-neutral-600 mt-1">Yoga bersama komunitas</span>
-            </div>
+            <img
+              src="assets/Jelajahi_Latihan (admin 2).png"
+              alt="Yoga bersama komunitas"
+              class="w-full aspect-[4/3] object-cover rounded-2xl border border-sage/60"
+            />
           </div>
 
           <div class="lg:col-span-6 space-y-4">
-            <p class="text-[11px] font-bold tracking-[0.06em] uppercase text-neutral-700">
+            <p class="text-[11px] font-bold tracking-[0.06em] uppercase text-pine">
               02 / Jadwal kelas
             </p>
-            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-neutral-900">
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-ink">
               Move, stretch, recharge
             </h1>
-            <p class="text-sm sm:text-base text-neutral-600 leading-relaxed max-w-md">
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed max-w-md">
               Tenangkan pikiran lewat yoga, luaskan pertemanan lewat latihan bersama.
             </p>
-            <p class="text-xs font-bold text-neutral-900 pt-1">
+            <p class="text-xs font-bold text-ink pt-1">
               Bergerak bersama tanpa batas kemampuan.
             </p>
 
             <div class="flex flex-wrap items-center gap-3 pt-2">
               <a
                 href="daftar.html"
-                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-semibold transition"
               >
                 Daftar mahasiswa &rarr;
               </a>
               <button
                 type="button"
-                class="btn-open-preview inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+                class="btn-open-preview inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg bg-white/70 border border-sage hover:bg-mist text-ink text-xs font-bold transition"
               >
                 <span aria-hidden="true">&#9654;</span> Pratinjau UniFit
               </button>
@@ -142,38 +154,37 @@
           data-slide="2"
         >
           <div class="lg:col-span-6">
-            <!-- Nanti ganti isi div ini dengan <img src="assets/promo-membership.jpg" class="w-full aspect-[4/3] object-cover rounded-2xl" alt="Fasilitas gym kampus" /> -->
-            <div class="w-full aspect-[4/3] rounded-2xl bg-neutral-100 border border-neutral-300 flex flex-col items-center justify-center text-center px-6">
-              <span class="text-xl font-bold text-neutral-900">photo</span>
-              <span class="text-xs text-neutral-500 mt-1.5">&approx; 4:3 &bull; 520 &times; 380 px</span>
-              <span class="text-xs text-neutral-600 mt-1">Fasilitas gym kampus</span>
-            </div>
+            <img
+              src="assets/Jelajahi_Latihan (admin 3).png"
+              alt="Fasilitas gym kampus"
+              class="w-full aspect-[4/3] object-cover rounded-2xl border border-sage/60"
+            />
           </div>
 
           <div class="lg:col-span-6 space-y-4">
-            <p class="text-[11px] font-bold tracking-[0.06em] uppercase text-neutral-700">
+            <p class="text-[11px] font-bold tracking-[0.06em] uppercase text-pine">
               03 / Membership
             </p>
-            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-neutral-900">
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-ink">
               Latihan rutin, tetap hemat
             </h1>
-            <p class="text-sm sm:text-base text-neutral-600 leading-relaxed max-w-md">
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed max-w-md">
               Nikmati akses gym mitra, kelas bersama, dan komunitas kampus mulai Rp99.000 per bulan.
             </p>
-            <p class="text-xs font-bold text-neutral-900 pt-1">
+            <p class="text-xs font-bold text-ink pt-1">
               Paket khusus mahasiswa
             </p>
 
             <div class="flex flex-wrap items-center gap-3 pt-2">
               <a
                 href="daftar.html"
-                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-semibold transition"
               >
                 Daftar mahasiswa &rarr;
               </a>
               <button
                 type="button"
-                class="btn-open-preview inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+                class="btn-open-preview inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-lg bg-white/70 border border-sage hover:bg-mist text-ink text-xs font-bold transition"
               >
                 <span aria-hidden="true">&#9654;</span> Pratinjau UniFit
               </button>
@@ -189,7 +200,7 @@
       <button
         type="button"
         id="btnPrev"
-        class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+        class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-white/70 border border-sage hover:bg-mist text-xs font-bold text-ink transition"
       >
         &larr; Sebelumnya
       </button>
@@ -200,7 +211,7 @@
           data-goto="0"
           role="tab"
           aria-selected="true"
-          class="dot-btn w-10 h-10 rounded-lg bg-neutral-900 border border-neutral-900 text-white text-xs font-bold transition"
+          class="dot-btn w-10 h-10 rounded-lg bg-pine border border-pine text-white text-xs font-bold transition"
         >
           01
         </button>
@@ -209,7 +220,7 @@
           data-goto="1"
           role="tab"
           aria-selected="false"
-          class="dot-btn w-10 h-10 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+          class="dot-btn w-10 h-10 rounded-lg bg-white/70 border border-sage hover:bg-mist text-ink text-xs font-bold transition"
         >
           02
         </button>
@@ -218,7 +229,7 @@
           data-goto="2"
           role="tab"
           aria-selected="false"
-          class="dot-btn w-10 h-10 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+          class="dot-btn w-10 h-10 rounded-lg bg-white/70 border border-sage hover:bg-mist text-ink text-xs font-bold transition"
         >
           03
         </button>
@@ -227,7 +238,7 @@
       <button
         type="button"
         id="btnNext"
-        class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+        class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-white/70 border border-sage hover:bg-mist text-xs font-bold text-ink transition"
       >
         Berikutnya &rarr;
       </button>
@@ -238,19 +249,19 @@
   <!-- MODAL PRATINJAU MULTIMEDIA -->
   <div
     id="previewModal"
-    class="hidden fixed inset-0 z-50 bg-neutral-950/60 backdrop-blur-[2px] flex items-center justify-center p-4 sm:p-6"
+    class="hidden fixed inset-0 z-50 bg-ink/60 backdrop-blur-[2px] flex items-center justify-center p-4 sm:p-6"
     role="dialog"
     aria-modal="true"
     aria-labelledby="modalTitle"
   >
-    <div class="w-full max-w-4xl bg-white rounded-3xl shadow-2xl p-6 sm:p-8 space-y-5">
+    <div class="w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-cream rounded-3xl shadow-2xl p-6 sm:p-7 space-y-5">
       <!-- Header Modal -->
       <div class="flex items-start justify-between gap-4">
         <div>
-          <h2 id="modalTitle" class="text-xl sm:text-2xl font-extrabold tracking-tight text-neutral-900">
+          <h2 id="modalTitle" class="text-xl sm:text-2xl font-extrabold tracking-tight text-ink">
             Kenalan dengan UniFit
           </h2>
-          <p class="text-xs sm:text-sm text-neutral-600 mt-1">
+          <p class="text-xs sm:text-sm text-ink-muted mt-1">
             Pilih bagian untuk melihat cuplikan tampilan.
           </p>
         </div>
@@ -258,30 +269,51 @@
         <button
           type="button"
           id="btnCloseModal"
-          class="px-4 py-2 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition shrink-0"
+          class="px-4 py-2 rounded-lg bg-white/70 border border-sage hover:bg-mist text-xs font-bold text-ink transition shrink-0"
         >
           Tutup &times;
         </button>
       </div>
 
       <!-- Area Video 16:9 -->
-      <!-- Nanti saat video asli sudah siap di assets/, ganti isi div ini dengan:
-           <video id="promoVideo" class="w-full h-full object-cover" controls src="assets/gym-kampus.mp4"></video> -->
-      <div class="w-full aspect-video rounded-2xl bg-neutral-100 border border-neutral-300 flex flex-col items-center justify-center text-center px-6 overflow-hidden">
-        <span class="text-[11px] font-bold tracking-[0.06em] uppercase text-neutral-700">
-          Video &bull; 16:9
-        </span>
-        <p id="videoChapterTitle" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-neutral-900 mt-2">
-          01 / Gym kampus
-        </p>
-        <p id="videoChapterDesc" class="text-xs sm:text-sm text-neutral-600 mt-2 max-w-md">
-          Area latihan dan peralatan untuk memulai sesi pertama.
-        </p>
+      <div class="relative w-full aspect-video rounded-2xl border border-sage/70 bg-mist overflow-hidden">
+        <!-- Gambar Pratinjau -->
+        <img
+          id="videoPreviewImg"
+          src="assets/Jelajahi_Latihan (admin 4).png"
+          alt="Pratinjau fasilitas gym kampus UniFit"
+          class="w-full h-full object-cover"
+        />
+
+        <!-- Overlay Teks (otomatis disembunyikan di 01 karena gambarnya sudah berisi teks & tombol play) -->
+        <div
+          id="videoOverlay"
+          class="hidden absolute inset-0 bg-mist/60 flex flex-col items-center justify-center text-center px-6"
+        >
+          <div
+            class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-ink/75 text-white flex items-center justify-center shadow-lg mb-3"
+            aria-hidden="true"
+          >
+            <svg class="w-6 h-6 ml-1" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+          </div>
+
+          <span class="text-[11px] font-bold tracking-[0.06em] uppercase text-pine">
+            Video &bull; 16:9
+          </span>
+          <p id="videoChapterTitle" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink mt-1.5">
+            01 / Gym kampus
+          </p>
+          <p id="videoChapterDesc" class="text-xs sm:text-sm text-ink-muted mt-1.5 max-w-md font-medium">
+            Area latihan dan peralatan untuk memulai sesi pertama.
+          </p>
+        </div>
       </div>
 
       <!-- Durasi & Pilihan Cuplikan -->
       <div class="space-y-3">
-        <p id="videoDuration" class="text-xs font-semibold text-neutral-700 tabular-nums">
+        <p id="videoDuration" class="text-xs font-semibold text-ink-muted tabular-nums">
           00:00 / 00:45
         </p>
 
@@ -289,21 +321,21 @@
           <button
             type="button"
             data-chapter="0"
-            class="chapter-btn px-4 py-2.5 rounded-lg border border-neutral-900 bg-neutral-900 text-white text-xs font-bold transition"
+            class="chapter-btn px-4 py-2.5 rounded-lg border border-pine bg-pine text-white text-xs font-bold transition"
           >
             01 &nbsp;Gym kampus
           </button>
           <button
             type="button"
             data-chapter="1"
-            class="chapter-btn px-4 py-2.5 rounded-lg border border-neutral-300 bg-white hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+            class="chapter-btn px-4 py-2.5 rounded-lg border border-sage bg-white/70 hover:bg-mist text-ink text-xs font-bold transition"
           >
             02 &nbsp;Kelas grup
           </button>
           <button
             type="button"
             data-chapter="2"
-            class="chapter-btn px-4 py-2.5 rounded-lg border border-neutral-300 bg-white hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+            class="chapter-btn px-4 py-2.5 rounded-lg border border-sage bg-white/70 hover:bg-mist text-ink text-xs font-bold transition"
           >
             03 &nbsp;Membership
           </button>
@@ -327,8 +359,8 @@
         const active = i === currentSlide;
         btn.setAttribute('aria-selected', String(active));
         btn.className = active
-          ? 'dot-btn w-10 h-10 rounded-lg bg-neutral-900 border border-neutral-900 text-white text-xs font-bold transition'
-          : 'dot-btn w-10 h-10 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition';
+          ? 'dot-btn w-10 h-10 rounded-lg bg-pine border border-pine text-white text-xs font-bold transition'
+          : 'dot-btn w-10 h-10 rounded-lg bg-white/70 border border-sage hover:bg-mist text-ink text-xs font-bold transition';
       });
     }
 
@@ -344,20 +376,28 @@
         title: '01 / Gym kampus',
         desc: 'Area latihan dan peralatan untuk memulai sesi pertama.',
         duration: '00:00 / 00:45',
+        img: 'assets/Jelajahi_Latihan (admin 4).png',
+        hasBakedText: true,
       },
       {
         title: '02 / Kelas grup',
         desc: 'Ikut kelas yoga, strength, dan HIIT bareng komunitas kampus.',
         duration: '00:00 / 00:40',
+        img: 'assets/Jelajahi_Latihan (admin 2).png',
+        hasBakedText: false,
       },
       {
         title: '03 / Membership',
         desc: 'Pilihan paket fleksibel mahasiswa mulai Rp99.000 per bulan.',
         duration: '00:00 / 00:35',
+        img: 'assets/Jelajahi_Latihan (admin 3).png',
+        hasBakedText: false,
       },
     ];
 
     const previewModal = document.getElementById('previewModal');
+    const videoPreviewImg = document.getElementById('videoPreviewImg');
+    const videoOverlay = document.getElementById('videoOverlay');
     const videoChapterTitle = document.getElementById('videoChapterTitle');
     const videoChapterDesc = document.getElementById('videoChapterDesc');
     const videoDuration = document.getElementById('videoDuration');
@@ -366,15 +406,19 @@
     function setChapter(index) {
       const ch = chapters[index];
       if (!ch) return;
+      videoPreviewImg.src = ch.img;
       videoChapterTitle.textContent = ch.title;
       videoChapterDesc.textContent = ch.desc;
       videoDuration.textContent = ch.duration;
 
+      // Sembunyikan overlay jika gambarnya sudah punya teks & tombol play bawaan
+      videoOverlay.classList.toggle('hidden', ch.hasBakedText);
+
       chapterBtns.forEach((btn, i) => {
         const active = i === index;
         btn.className = active
-          ? 'chapter-btn px-4 py-2.5 rounded-lg border border-neutral-900 bg-neutral-900 text-white text-xs font-bold transition'
-          : 'chapter-btn px-4 py-2.5 rounded-lg border border-neutral-300 bg-white hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition';
+          ? 'chapter-btn px-4 py-2.5 rounded-lg border border-pine bg-pine text-white text-xs font-bold transition'
+          : 'chapter-btn px-4 py-2.5 rounded-lg border border-sage bg-white/70 hover:bg-mist text-ink text-xs font-bold transition';
       });
     }
 

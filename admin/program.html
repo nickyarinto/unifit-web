@@ -18,21 +18,34 @@
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
           },
+          colors: {
+            cream: '#FBF9F4',
+            sidebar: '#E3ECE8',
+            pine: '#354F47',
+            'pine-dark': '#2A4039',
+            'pine-soft': '#6C837A',
+            sage: '#C8D8CE',
+            mist: '#E9EFEA',
+            sand: '#EAE0D0',
+            sky: '#DCE7EE',
+            ink: '#1F2D28',
+            'ink-muted': '#55635D',
+          },
         },
       },
     };
   </script>
 </head>
-<body class="bg-white text-neutral-900 font-sans antialiased">
+<body class="bg-cream text-ink font-sans antialiased">
 
   <div class="min-h-screen flex flex-col lg:flex-row">
 
     <!-- SIDEBAR ADMIN -->
-    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-neutral-100 px-5 py-7 flex flex-col">
+    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-sidebar px-5 py-7 flex flex-col">
       <div class="flex items-center justify-between lg:block">
         <a href="paket.html" class="block w-fit">
-          <span class="block text-2xl font-extrabold tracking-tight leading-none text-neutral-900">uniFit</span>
-          <span class="block text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600 mt-1.5">
+          <span class="block text-2xl font-extrabold tracking-tight leading-none text-pine">uniFit</span>
+          <span class="block text-[9px] font-bold tracking-[0.06em] uppercase text-ink-muted mt-1.5">
             Panel Admin / Demo
           </span>
         </a>
@@ -40,38 +53,38 @@
         <button
           type="button"
           id="btnToggleSidebar"
-          class="lg:hidden px-3 py-1.5 rounded-lg bg-white border border-neutral-300 text-xs font-semibold text-neutral-900"
+          class="lg:hidden px-3 py-1.5 rounded-lg bg-white/80 border border-sage text-xs font-semibold text-ink"
         >
           Menu
         </button>
       </div>
 
-      <div id="sidebarNav" class="hidden lg:block mt-5 pt-5 border-t border-neutral-300/80">
+      <div id="sidebarNav" class="hidden lg:block mt-5 pt-5 border-t border-sage/70">
         <nav class="space-y-2.5">
           <a
             href="paket.html"
-            class="block w-full px-4 py-3 rounded-lg bg-white border border-neutral-200 hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+            class="block w-full px-4 py-3 rounded-lg bg-white/80 border border-sage/70 hover:bg-mist text-ink text-xs font-bold transition"
           >
             Paket membership
           </a>
 
           <a
             href="program.html"
-            class="block w-full px-4 py-3 rounded-lg bg-neutral-900 text-white text-xs font-bold transition"
+            class="block w-full px-4 py-3 rounded-lg bg-pine text-white text-xs font-bold transition"
           >
             Program latihan
           </a>
 
           <a
             href="kelas.html"
-            class="block w-full px-4 py-3 rounded-lg bg-white border border-neutral-200 hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+            class="block w-full px-4 py-3 rounded-lg bg-white/80 border border-sage/70 hover:bg-mist text-ink text-xs font-bold transition"
           >
             Jadwal kelas
           </a>
 
           <a
             href="../index.html"
-            class="block w-full px-4 py-3 rounded-lg bg-white border border-neutral-200 hover:bg-neutral-50 text-neutral-900 text-xs font-bold transition"
+            class="block w-full px-4 py-3 rounded-lg bg-white/80 border border-sage/70 hover:bg-mist text-ink text-xs font-bold transition"
           >
             &larr; Situs UniFit
           </a>
@@ -85,13 +98,13 @@
       <!-- Header -->
       <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <p class="text-[10px] font-bold tracking-[0.06em] uppercase text-neutral-700">
+          <p class="text-[10px] font-bold tracking-[0.06em] uppercase text-pine">
             Layanan / Kelola Data
           </p>
-          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-900 mt-1.5">
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink mt-1.5">
             Program latihan
           </h1>
-          <p class="text-xs sm:text-sm text-neutral-600 mt-1.5">
+          <p class="text-xs sm:text-sm text-ink-muted mt-1.5">
             Kelola program, target level, dan status publikasi.
           </p>
         </div>
@@ -99,7 +112,7 @@
         <button
           type="button"
           id="btnOpenTambah"
-          class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-bold transition w-fit shrink-0"
+          class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-bold transition w-fit shrink-0"
         >
           + Tambah program
         </button>
@@ -113,13 +126,13 @@
             id="inputCari"
             placeholder="Cari berdasarkan kode..."
             aria-label="Cari program berdasarkan kode"
-            class="w-full sm:w-60 px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 transition"
+            class="w-full sm:w-60 px-4 py-2.5 rounded-lg bg-white/80 border border-sage text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine focus:bg-white transition"
           />
 
           <button
             type="button"
             id="btnCariDemo"
-            class="px-4 py-2.5 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+            class="px-4 py-2.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink transition"
           >
             Cari PRG-02
           </button>
@@ -127,7 +140,7 @@
           <button
             type="button"
             id="btnTampilkanSemua"
-            class="px-4 py-2.5 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+            class="px-4 py-2.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink transition"
           >
             Tampilkan semua
           </button>
@@ -136,18 +149,18 @@
         <button
           type="button"
           id="btnResetDemo"
-          class="px-4 py-2.5 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition w-fit"
+          class="px-4 py-2.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink transition w-fit"
         >
           Reset demo
         </button>
       </section>
 
       <!-- Tabel Data Program -->
-      <section class="rounded-2xl border border-neutral-200 bg-white overflow-hidden">
+      <section class="rounded-2xl border border-sage bg-white/80 overflow-hidden">
         <div class="overflow-x-auto min-h-[300px]">
           <table class="w-full min-w-[700px] text-left border-collapse">
             <thead>
-              <tr class="bg-neutral-200/80 text-xs font-bold text-neutral-900">
+              <tr class="bg-sage/60 text-xs font-bold text-ink">
                 <th class="py-3.5 pl-6 pr-4 w-28">Kode</th>
                 <th class="py-3.5 px-4">Nama layanan</th>
                 <th class="py-3.5 px-4 w-52">Level / durasi</th>
@@ -155,7 +168,7 @@
                 <th class="py-3.5 pl-4 pr-6 w-56">Aksi</th>
               </tr>
             </thead>
-            <tbody id="tableBody" class="divide-y divide-neutral-200 text-xs">
+            <tbody id="tableBody" class="divide-y divide-sage/50 text-xs">
               <!-- Baris diisi lewat JavaScript -->
             </tbody>
           </table>
@@ -164,14 +177,14 @@
 
       <!-- Status Bar Bawah Tabel -->
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-        <p id="statusTabel" class="font-bold text-neutral-900">Semua data</p>
-        <p class="text-neutral-600">Mode demo &middot; Perubahan hanya berlaku selama pratinjau.</p>
+        <p id="statusTabel" class="font-bold text-ink">Semua data</p>
+        <p class="text-ink-muted">Mode demo &middot; Perubahan hanya berlaku selama pratinjau.</p>
       </div>
 
       <!-- Callout Panduan Demo -->
-      <section class="bg-neutral-100 rounded-xl px-5 py-4 space-y-1">
-        <p class="text-xs font-bold text-neutral-900">Coba alur pengelolaan</p>
-        <p class="text-xs text-neutral-600">
+      <section class="bg-mist rounded-xl px-5 py-4 space-y-1">
+        <p class="text-xs font-bold text-ink">Coba alur pengelolaan</p>
+        <p class="text-xs text-ink-muted">
           Cari contoh kode PRG-02, atau gunakan Tambah, Detail, Edit, dan Hapus pada daftar.
         </p>
       </section>
@@ -183,25 +196,25 @@
   <!-- MODAL 1: TAMBAH PROGRAM -->
   <div
     id="modalTambah"
-    class="modal-overlay hidden fixed inset-0 z-50 bg-neutral-950/60 backdrop-blur-[2px] flex items-center justify-center p-4"
+    class="modal-overlay hidden fixed inset-0 z-50 bg-ink/60 backdrop-blur-[2px] flex items-center justify-center p-4"
     role="dialog"
     aria-modal="true"
     aria-labelledby="titleTambah"
   >
-    <div class="w-full max-w-lg bg-white rounded-2xl shadow-2xl p-6 sm:p-7">
+    <div class="w-full max-w-lg bg-cream rounded-2xl shadow-2xl p-6 sm:p-7">
       <div class="flex items-start justify-between gap-4">
         <div>
-          <h2 id="titleTambah" class="text-xl sm:text-2xl font-extrabold tracking-tight text-neutral-900">
+          <h2 id="titleTambah" class="text-xl sm:text-2xl font-extrabold tracking-tight text-ink">
             Tambah program
           </h2>
-          <p class="text-xs text-neutral-600 mt-1.5">
+          <p class="text-xs text-ink-muted mt-1.5">
             Form demo terisi contoh. Simpan untuk menambahkan baris draf.
           </p>
         </div>
         <button
           type="button"
           data-close="modalTambah"
-          class="px-3 py-1.5 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 shrink-0 transition"
+          class="px-3 py-1.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink shrink-0 transition"
         >
           Tutup &times;
         </button>
@@ -209,30 +222,30 @@
 
       <form id="formTambah" class="mt-5 space-y-4">
         <div>
-          <label for="tambahNama" class="block text-xs font-bold text-neutral-900 mb-1.5">
+          <label for="tambahNama" class="block text-xs font-bold text-ink mb-1.5">
             Nama program
           </label>
           <input
             type="text"
             id="tambahNama"
             required
-            class="w-full px-4 py-2.5 rounded-lg bg-neutral-50 border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            class="w-full px-4 py-2.5 rounded-lg bg-mist border border-sage text-xs text-ink focus:outline-none focus:ring-2 focus:ring-pine focus:bg-white transition"
           />
         </div>
 
         <div>
-          <label for="tambahLevel" class="block text-xs font-bold text-neutral-900 mb-1.5">
+          <label for="tambahLevel" class="block text-xs font-bold text-ink mb-1.5">
             Level / durasi
           </label>
           <input
             type="text"
             id="tambahLevel"
             required
-            class="w-full px-4 py-2.5 rounded-lg bg-neutral-50 border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            class="w-full px-4 py-2.5 rounded-lg bg-mist border border-sage text-xs text-ink focus:outline-none focus:ring-2 focus:ring-pine focus:bg-white transition"
           />
         </div>
 
-        <p id="nextKodeLabel" class="text-[11px] font-bold text-neutral-900">
+        <p id="nextKodeLabel" class="text-[11px] font-bold text-pine">
           Kode otomatis: PRG-04 &middot; Status awal: Draf
         </p>
 
@@ -240,13 +253,13 @@
           <button
             type="button"
             data-close="modalTambah"
-            class="px-4 py-2.5 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+            class="px-4 py-2.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink transition"
           >
             Batal
           </button>
           <button
             type="submit"
-            class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-bold transition"
+            class="px-5 py-2.5 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-bold transition"
           >
             Simpan layanan
           </button>
@@ -258,25 +271,25 @@
   <!-- MODAL 2: DETAIL PROGRAM -->
   <div
     id="modalDetail"
-    class="modal-overlay hidden fixed inset-0 z-50 bg-neutral-950/60 backdrop-blur-[2px] flex items-center justify-center p-4"
+    class="modal-overlay hidden fixed inset-0 z-50 bg-ink/60 backdrop-blur-[2px] flex items-center justify-center p-4"
     role="dialog"
     aria-modal="true"
     aria-labelledby="titleDetail"
   >
-    <div class="w-full max-w-lg bg-white rounded-2xl shadow-2xl p-6 sm:p-7">
+    <div class="w-full max-w-lg bg-cream rounded-2xl shadow-2xl p-6 sm:p-7">
       <div class="flex items-start justify-between gap-4">
         <div>
-          <h2 id="titleDetail" class="text-xl sm:text-2xl font-extrabold tracking-tight text-neutral-900">
+          <h2 id="titleDetail" class="text-xl sm:text-2xl font-extrabold tracking-tight text-ink">
             Detail program
           </h2>
-          <p class="text-xs text-neutral-600 mt-1.5">
+          <p class="text-xs text-ink-muted mt-1.5">
             Lihat informasi layanan yang dipilih.
           </p>
         </div>
         <button
           type="button"
           data-close="modalDetail"
-          class="px-3 py-1.5 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 shrink-0 transition"
+          class="px-3 py-1.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink shrink-0 transition"
         >
           Tutup &times;
         </button>
@@ -284,38 +297,38 @@
 
       <div class="mt-5 space-y-4">
         <div>
-          <label for="detailNama" class="block text-xs font-bold text-neutral-900 mb-1.5">
+          <label for="detailNama" class="block text-xs font-bold text-ink mb-1.5">
             Nama program
           </label>
           <input
             type="text"
             id="detailNama"
             readonly
-            class="w-full px-4 py-2.5 rounded-lg bg-neutral-50 border border-neutral-300 text-xs text-neutral-900 cursor-default focus:outline-none"
+            class="w-full px-4 py-2.5 rounded-lg bg-mist border border-sage text-xs text-ink cursor-default focus:outline-none"
           />
         </div>
 
         <div>
-          <label for="detailLevel" class="block text-xs font-bold text-neutral-900 mb-1.5">
+          <label for="detailLevel" class="block text-xs font-bold text-ink mb-1.5">
             Level / durasi
           </label>
           <input
             type="text"
             id="detailLevel"
             readonly
-            class="w-full px-4 py-2.5 rounded-lg bg-neutral-50 border border-neutral-300 text-xs text-neutral-900 cursor-default focus:outline-none"
+            class="w-full px-4 py-2.5 rounded-lg bg-mist border border-sage text-xs text-ink cursor-default focus:outline-none"
           />
         </div>
 
         <div>
-          <label for="detailStatus" class="block text-xs font-bold text-neutral-900 mb-1.5">
+          <label for="detailStatus" class="block text-xs font-bold text-ink mb-1.5">
             Status
           </label>
           <input
             type="text"
             id="detailStatus"
             readonly
-            class="w-full px-4 py-2.5 rounded-lg bg-neutral-50 border border-neutral-300 text-xs text-neutral-900 cursor-default focus:outline-none"
+            class="w-full px-4 py-2.5 rounded-lg bg-mist border border-sage text-xs text-ink cursor-default focus:outline-none"
           />
         </div>
 
@@ -323,7 +336,7 @@
           <button
             type="button"
             data-close="modalDetail"
-            class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-bold transition"
+            class="px-5 py-2.5 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-bold transition"
           >
             Kembali ke daftar
           </button>
@@ -335,25 +348,25 @@
   <!-- MODAL 3: EDIT PROGRAM -->
   <div
     id="modalEdit"
-    class="modal-overlay hidden fixed inset-0 z-50 bg-neutral-950/60 backdrop-blur-[2px] flex items-center justify-center p-4"
+    class="modal-overlay hidden fixed inset-0 z-50 bg-ink/60 backdrop-blur-[2px] flex items-center justify-center p-4"
     role="dialog"
     aria-modal="true"
     aria-labelledby="titleEdit"
   >
-    <div class="w-full max-w-lg bg-white rounded-2xl shadow-2xl p-6 sm:p-7">
+    <div class="w-full max-w-lg bg-cream rounded-2xl shadow-2xl p-6 sm:p-7">
       <div class="flex items-start justify-between gap-4">
         <div>
-          <h2 id="titleEdit" class="text-xl sm:text-2xl font-extrabold tracking-tight text-neutral-900">
+          <h2 id="titleEdit" class="text-xl sm:text-2xl font-extrabold tracking-tight text-ink">
             Edit program
           </h2>
-          <p class="text-xs text-neutral-600 mt-1.5">
+          <p class="text-xs text-ink-muted mt-1.5">
             Gunakan nilai contoh atau simpan data saat ini.
           </p>
         </div>
         <button
           type="button"
           data-close="modalEdit"
-          class="px-3 py-1.5 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 shrink-0 transition"
+          class="px-3 py-1.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink shrink-0 transition"
         >
           Tutup &times;
         </button>
@@ -361,33 +374,33 @@
 
       <form id="formEdit" class="mt-5 space-y-4">
         <div>
-          <label for="editNama" class="block text-xs font-bold text-neutral-900 mb-1.5">
+          <label for="editNama" class="block text-xs font-bold text-ink mb-1.5">
             Nama program
           </label>
           <input
             type="text"
             id="editNama"
             required
-            class="w-full px-4 py-2.5 rounded-lg bg-neutral-50 border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            class="w-full px-4 py-2.5 rounded-lg bg-mist border border-sage text-xs text-ink focus:outline-none focus:ring-2 focus:ring-pine focus:bg-white transition"
           />
         </div>
 
         <div>
-          <label for="editLevel" class="block text-xs font-bold text-neutral-900 mb-1.5">
+          <label for="editLevel" class="block text-xs font-bold text-ink mb-1.5">
             Level / durasi
           </label>
           <input
             type="text"
             id="editLevel"
             required
-            class="w-full px-4 py-2.5 rounded-lg bg-neutral-50 border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+            class="w-full px-4 py-2.5 rounded-lg bg-mist border border-sage text-xs text-ink focus:outline-none focus:ring-2 focus:ring-pine focus:bg-white transition"
           />
         </div>
 
         <button
           type="button"
           id="btnIsiContohEdit"
-          class="px-3.5 py-2 rounded-lg bg-neutral-100 border border-neutral-300 hover:bg-neutral-200 text-xs font-bold text-neutral-900 transition"
+          class="px-3.5 py-2 rounded-lg bg-mist border border-sage hover:bg-sage/60 text-xs font-bold text-ink transition"
         >
           Isi contoh perubahan
         </button>
@@ -396,13 +409,13 @@
           <button
             type="button"
             data-close="modalEdit"
-            class="px-4 py-2.5 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+            class="px-4 py-2.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink transition"
           >
             Batal
           </button>
           <button
             type="submit"
-            class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-bold transition"
+            class="px-5 py-2.5 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-bold transition"
           >
             Simpan perubahan
           </button>
@@ -414,33 +427,33 @@
   <!-- MODAL 4: HAPUS PROGRAM -->
   <div
     id="modalHapus"
-    class="modal-overlay hidden fixed inset-0 z-50 bg-neutral-950/60 backdrop-blur-[2px] flex items-center justify-center p-4"
+    class="modal-overlay hidden fixed inset-0 z-50 bg-ink/60 backdrop-blur-[2px] flex items-center justify-center p-4"
     role="dialog"
     aria-modal="true"
     aria-labelledby="titleHapus"
   >
-    <div class="w-full max-w-lg bg-white rounded-2xl shadow-2xl p-6 sm:p-7">
+    <div class="w-full max-w-lg bg-cream rounded-2xl shadow-2xl p-6 sm:p-7">
       <div class="flex items-start justify-between gap-4">
         <div>
-          <h2 id="titleHapus" class="text-xl sm:text-2xl font-extrabold tracking-tight text-neutral-900">
+          <h2 id="titleHapus" class="text-xl sm:text-2xl font-extrabold tracking-tight text-ink">
             Hapus program
           </h2>
-          <p class="text-xs text-neutral-600 mt-1.5">
+          <p class="text-xs text-ink-muted mt-1.5">
             Konfirmasi sebelum menghapus layanan dari daftar.
           </p>
         </div>
         <button
           type="button"
           data-close="modalHapus"
-          class="px-3 py-1.5 rounded-lg border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 shrink-0 transition"
+          class="px-3 py-1.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink shrink-0 transition"
         >
           Tutup &times;
         </button>
       </div>
 
       <div class="mt-5 space-y-2">
-        <p id="hapusNama" class="text-base font-extrabold text-neutral-900">Upper Body Strength</p>
-        <p class="text-xs text-neutral-600">
+        <p id="hapusNama" class="text-base font-extrabold text-ink">Upper Body Strength</p>
+        <p class="text-xs text-ink-muted">
           Layanan akan hilang dari tabel pada sesi demo ini.
         </p>
       </div>
@@ -449,14 +462,14 @@
         <button
           type="button"
           data-close="modalHapus"
-          class="px-4 py-2.5 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+          class="px-4 py-2.5 rounded-lg bg-white/80 border border-sage hover:bg-mist text-xs font-bold text-ink transition"
         >
           Batal
         </button>
         <button
           type="button"
           id="btnKonfirmasiHapus"
-          class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-bold transition"
+          class="px-5 py-2.5 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-bold transition"
         >
           Ya, hapus layanan
         </button>
@@ -529,7 +542,7 @@
       if (filtered.length === 0) {
         tableBody.innerHTML = `
           <tr>
-            <td colspan="5" class="py-12 px-6 text-center text-xs text-neutral-500">
+            <td colspan="5" class="py-12 px-6 text-center text-xs text-ink-muted">
               Program dengan kode &ldquo;${escapeHtml(inputCari.value.trim())}&rdquo; tidak ditemukan.
             </td>
           </tr>
@@ -537,13 +550,13 @@
       } else {
         tableBody.innerHTML = filtered
           .map((item, idx) => {
-            const rowBg = idx % 2 === 1 ? 'bg-neutral-100/75' : 'bg-white';
-            const statusClass = item.status === 'Aktif' ? 'text-neutral-900' : 'text-neutral-600';
+            const rowBg = idx % 2 === 1 ? 'bg-mist/60' : 'bg-white/60';
+            const statusClass = item.status === 'Aktif' ? 'text-pine' : 'text-ink-muted';
             return `
               <tr class="${rowBg}">
-                <td class="py-4 pl-6 pr-4 text-neutral-600 whitespace-nowrap">${escapeHtml(item.kode)}</td>
-                <td class="py-4 px-4 font-bold text-neutral-900 whitespace-nowrap">${escapeHtml(item.nama)}</td>
-                <td class="py-4 px-4 text-neutral-700 whitespace-nowrap">${escapeHtml(item.levelDurasi)}</td>
+                <td class="py-4 pl-6 pr-4 text-ink-muted whitespace-nowrap">${escapeHtml(item.kode)}</td>
+                <td class="py-4 px-4 font-bold text-ink whitespace-nowrap">${escapeHtml(item.nama)}</td>
+                <td class="py-4 px-4 text-ink-muted whitespace-nowrap">${escapeHtml(item.levelDurasi)}</td>
                 <td class="py-4 px-4 font-bold ${statusClass} whitespace-nowrap">${escapeHtml(item.status)}</td>
                 <td class="py-4 pl-4 pr-6 whitespace-nowrap">
                   <div class="inline-flex items-center gap-2">
@@ -551,7 +564,7 @@
                       type="button"
                       data-action="detail"
                       data-kode="${escapeHtml(item.kode)}"
-                      class="px-3 py-1.5 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+                      class="px-3 py-1.5 rounded-lg bg-white border border-sage hover:bg-mist text-xs font-bold text-ink transition"
                     >
                       Detail
                     </button>
@@ -559,7 +572,7 @@
                       type="button"
                       data-action="edit"
                       data-kode="${escapeHtml(item.kode)}"
-                      class="px-3 py-1.5 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+                      class="px-3 py-1.5 rounded-lg bg-white border border-sage hover:bg-mist text-xs font-bold text-ink transition"
                     >
                       Edit
                     </button>
@@ -567,7 +580,7 @@
                       type="button"
                       data-action="hapus"
                       data-kode="${escapeHtml(item.kode)}"
-                      class="px-3 py-1.5 rounded-lg bg-white border border-neutral-300 hover:bg-neutral-50 text-xs font-bold text-neutral-900 transition"
+                      class="px-3 py-1.5 rounded-lg bg-white border border-sage hover:bg-mist text-xs font-bold text-ink transition"
                     >
                       Hapus
                     </button>

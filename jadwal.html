@@ -206,7 +206,7 @@
       <section class="space-y-4">
         <div class="flex items-center justify-between gap-4">
           <h2 id="labelBulan" class="text-lg sm:text-xl font-extrabold tracking-tight text-ink">
-            Mei 2026
+            Memuat bulan...
           </h2>
 
           <div class="inline-flex items-center gap-4 text-xs text-ink-muted">
@@ -218,7 +218,7 @@
             >
               &lsaquo;
             </button>
-            <span class="font-medium text-ink">Minggu ini</span>
+            <span id="labelMinggu" class="font-medium text-ink">Minggu ini</span>
             <button
               type="button"
               id="btnMingguNext"
@@ -231,68 +231,39 @@
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">
-          <button
-            type="button"
-            data-label="SENIN, 19 MEI"
-            class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition"
-          >
-            <span class="block text-xs text-ink-muted">Sen</span>
-            <span class="block text-base font-extrabold mt-0.5">19</span>
+          <button type="button" class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition">
+            <span class="day-short block text-xs text-ink-muted">Sen</span>
+            <span class="day-num block text-base font-extrabold mt-0.5">-</span>
           </button>
 
-          <button
-            type="button"
-            data-label="SELASA, 20 MEI"
-            aria-pressed="true"
-            class="day-btn text-left rounded-xl bg-pine text-white px-4 py-4 transition"
-          >
-            <span class="block text-xs text-white/75">Sel</span>
-            <span class="block text-base font-extrabold mt-0.5">20</span>
+          <button type="button" class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition">
+            <span class="day-short block text-xs text-ink-muted">Sel</span>
+            <span class="day-num block text-base font-extrabold mt-0.5">-</span>
           </button>
 
-          <button
-            type="button"
-            data-label="RABU, 21 MEI"
-            class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition"
-          >
-            <span class="block text-xs text-ink-muted">Rab</span>
-            <span class="block text-base font-extrabold mt-0.5">21</span>
+          <button type="button" class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition">
+            <span class="day-short block text-xs text-ink-muted">Rab</span>
+            <span class="day-num block text-base font-extrabold mt-0.5">-</span>
           </button>
 
-          <button
-            type="button"
-            data-label="KAMIS, 22 MEI"
-            class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition"
-          >
-            <span class="block text-xs text-ink-muted">Kam</span>
-            <span class="block text-base font-extrabold mt-0.5">22</span>
+          <button type="button" class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition">
+            <span class="day-short block text-xs text-ink-muted">Kam</span>
+            <span class="day-num block text-base font-extrabold mt-0.5">-</span>
           </button>
 
-          <button
-            type="button"
-            data-label="JUMAT, 23 MEI"
-            class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition"
-          >
-            <span class="block text-xs text-ink-muted">Jum</span>
-            <span class="block text-base font-extrabold mt-0.5">23</span>
+          <button type="button" class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition">
+            <span class="day-short block text-xs text-ink-muted">Jum</span>
+            <span class="day-num block text-base font-extrabold mt-0.5">-</span>
           </button>
 
-          <button
-            type="button"
-            data-label="SABTU, 24 MEI"
-            class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition"
-          >
-            <span class="block text-xs text-ink-muted">Sab</span>
-            <span class="block text-base font-extrabold mt-0.5">24</span>
+          <button type="button" class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition">
+            <span class="day-short block text-xs text-ink-muted">Sab</span>
+            <span class="day-num block text-base font-extrabold mt-0.5">-</span>
           </button>
 
-          <button
-            type="button"
-            data-label="MINGGU, 25 MEI"
-            class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition"
-          >
-            <span class="block text-xs text-ink-muted">Min</span>
-            <span class="block text-base font-extrabold mt-0.5">25</span>
+          <button type="button" class="day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition">
+            <span class="day-short block text-xs text-ink-muted">Min</span>
+            <span class="day-num block text-base font-extrabold mt-0.5">-</span>
           </button>
         </div>
       </section>
@@ -346,7 +317,7 @@
       <!-- Daftar Jadwal Kelas -->
       <section class="space-y-4">
         <p id="labelHariAktif" class="text-[10px] font-bold tracking-[0.06em] uppercase text-pine">
-          SELASA, 20 MEI &bull; <span id="jumlahKelas">4</span> KELAS TERSEDIA
+          MEMUAT JADWAL &bull; <span id="jumlahKelas">4</span> KELAS TERSEDIA
         </p>
 
         <div id="daftarKelas" class="space-y-3.5">
@@ -532,29 +503,115 @@
       });
     }
 
-    // Pilih hari di bar mingguan
-    const dayBtns = document.querySelectorAll('.day-btn');
-    const labelHariAktif = document.getElementById('labelHariAktif');
+    // === KALENDER MINGGUAN OTOMATIS (SINKRON DENGAN TANGGAL REAL-TIME DASHBOARD) ===
+    const namaHariPanjang = ['MINGGU', 'SENIN', 'SELASA', 'RABU', 'KAMIS', 'JUMAT', 'SABTU'];
+    const namaBulan = [
+      'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
+      'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
+    ];
 
-    dayBtns.forEach((btn) => {
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    // Indeks hari aktif (0 = Senin ... 6 = Minggu), default ke hari ini
+    let selectedDayIndex = today.getDay() === 0 ? 6 : today.getDay() - 1;
+    let weekOffset = 0;
+
+    const dayBtns = document.querySelectorAll('.day-btn');
+    const labelBulan = document.getElementById('labelBulan');
+    const labelMinggu = document.getElementById('labelMinggu');
+    const labelHariAktif = document.getElementById('labelHariAktif');
+    const btnMingguPrev = document.getElementById('btnMingguPrev');
+    const btnMingguNext = document.getElementById('btnMingguNext');
+
+    function getMondayOfWeek(baseDate, offsetWeeks) {
+      const d = new Date(baseDate);
+      const day = d.getDay(); // 0 = Minggu, 1 = Senin, ..., 6 = Sabtu
+      const diffToMonday = day === 0 ? -6 : 1 - day;
+      d.setDate(d.getDate() + diffToMonday + offsetWeeks * 7);
+      return d;
+    }
+
+    function updateActiveDayUI() {
+      const activeBtn = dayBtns[selectedDayIndex];
+      if (!activeBtn) return;
+
+      dayBtns.forEach((b, idx) => {
+        const isActive = idx === selectedDayIndex;
+        b.setAttribute('aria-pressed', String(isActive));
+        b.className = isActive
+          ? 'day-btn text-left rounded-xl bg-pine text-white px-4 py-4 transition'
+          : 'day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition';
+
+        const dayText = b.querySelector('.day-short');
+        if (dayText) {
+          dayText.className = isActive
+            ? 'day-short block text-xs text-white/75'
+            : 'day-short block text-xs text-ink-muted';
+        }
+      });
+
+      // Update judul bulan & tahun sesuai tanggal yang dipilih
+      labelBulan.textContent = activeBtn.dataset.bulanTahun;
+
+      // Update label hari aktif + jumlah kelas tampil
+      const total = document.querySelectorAll('.kelas-card:not(.hidden)').length;
+      labelHariAktif.innerHTML = `${activeBtn.dataset.label} &bull; <span id="jumlahKelas">${total}</span> KELAS TERSEDIA`;
+    }
+
+    function renderWeek() {
+      const monday = getMondayOfWeek(today, weekOffset);
+
+      dayBtns.forEach((btn, idx) => {
+        const d = new Date(monday);
+        d.setDate(monday.getDate() + idx);
+
+        const tanggal = d.getDate();
+        const bulan = namaBulan[d.getMonth()];
+        const tahun = d.getFullYear();
+        const hariFull = namaHariPanjang[d.getDay()];
+
+        btn.querySelector('.day-num').textContent = tanggal;
+        btn.dataset.label = `${hariFull}, ${tanggal} ${bulan.toUpperCase()} ${tahun}`;
+        btn.dataset.bulanTahun = `${bulan} ${tahun}`;
+      });
+
+      // Label navigasi minggu
+      if (weekOffset === 0) {
+        labelMinggu.textContent = 'Minggu ini';
+      } else if (weekOffset === -1) {
+        labelMinggu.textContent = 'Minggu lalu';
+      } else if (weekOffset === 1) {
+        labelMinggu.textContent = 'Minggu depan';
+      } else if (weekOffset > 1) {
+        labelMinggu.textContent = `+${weekOffset} minggu`;
+      } else {
+        labelMinggu.textContent = `${weekOffset} minggu`;
+      }
+
+      updateActiveDayUI();
+    }
+
+    dayBtns.forEach((btn, idx) => {
       btn.addEventListener('click', () => {
-        dayBtns.forEach((b) => {
-          const isActive = b === btn;
-          b.setAttribute('aria-pressed', String(isActive));
-          b.className = isActive
-            ? 'day-btn text-left rounded-xl bg-pine text-white px-4 py-4 transition'
-            : 'day-btn text-left rounded-xl bg-mist hover:bg-sage/50 text-ink px-4 py-4 transition';
-          const dayText = b.querySelector('span');
-          if (dayText) {
-            dayText.className = isActive
-              ? 'block text-xs text-white/75'
-              : 'block text-xs text-ink-muted';
-          }
-        });
-        const total = document.querySelectorAll('.kelas-card:not(.hidden)').length;
-        labelHariAktif.innerHTML = `${btn.dataset.label} &bull; <span id="jumlahKelas">${total}</span> KELAS TERSEDIA`;
+        selectedDayIndex = idx;
+        updateActiveDayUI();
       });
     });
+
+    if (btnMingguPrev) {
+      btnMingguPrev.addEventListener('click', () => {
+        weekOffset -= 1;
+        renderWeek();
+      });
+    }
+
+    if (btnMingguNext) {
+      btnMingguNext.addEventListener('click', () => {
+        weekOffset += 1;
+        renderWeek();
+      });
+    }
 
     // Filter kategori, lokasi, dan level
     const filterKategori = document.getElementById('filterKategori');
@@ -613,8 +670,12 @@
         }
       });
     });
+
+    // Jalankan kalender pertama kali saat halaman dibuka
+    renderWeek();
   </script>
   <script src="js/data.js"></script>
   <script src="js/frontend.js"></script>
+  <script src="js/user.js"></script>
 </body>
 </html>

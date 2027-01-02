@@ -18,23 +18,36 @@
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
           },
+          colors: {
+            cream: '#FBF9F4',
+            sidebar: '#E3ECE8',
+            pine: '#354F47',
+            'pine-dark': '#2A4039',
+            'pine-soft': '#6C837A',
+            sage: '#C8D8CE',
+            mist: '#E9EFEA',
+            sand: '#EAE0D0',
+            sky: '#DCE7EE',
+            ink: '#1F2D28',
+            'ink-muted': '#55635D',
+          },
         },
       },
     };
   </script>
 </head>
-<body class="bg-white text-neutral-900 font-sans antialiased">
+<body class="bg-cream text-ink font-sans antialiased">
 
   <div class="min-h-screen flex flex-col lg:flex-row">
 
     <!-- SIDEBAR -->
-    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-neutral-100 px-6 py-7 flex flex-col justify-between">
+    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-sidebar px-6 py-7 flex flex-col justify-between">
       <div>
         <!-- Brand -->
         <div class="flex items-center justify-between lg:block mb-9">
           <a href="index.html" class="block w-fit">
-            <span class="block text-2xl font-extrabold tracking-tight leading-none">uniFit</span>
-            <span class="block text-[9px] font-medium tracking-[0.08em] uppercase text-neutral-600 mt-1.5">
+            <span class="block text-2xl font-extrabold tracking-tight leading-none text-pine">uniFit</span>
+            <span class="block text-[9px] font-medium tracking-[0.08em] uppercase text-ink-muted mt-1.5">
               Student Fitness Club
             </span>
           </a>
@@ -42,7 +55,7 @@
           <button
             type="button"
             id="btnToggleSidebar"
-            class="lg:hidden px-3 py-1.5 rounded-lg bg-neutral-200 text-xs font-semibold text-neutral-900"
+            class="lg:hidden px-3 py-1.5 rounded-lg bg-sage/70 text-xs font-semibold text-ink"
           >
             Menu
           </button>
@@ -50,64 +63,64 @@
 
         <!-- Navigasi -->
         <div id="sidebarNav" class="hidden lg:block">
-          <p class="text-[9px] font-bold tracking-[0.08em] uppercase text-neutral-500 px-3 mb-3">
+          <p class="text-[9px] font-bold tracking-[0.08em] uppercase text-ink-muted px-3 mb-3">
             Workspace
           </p>
 
-          <nav class="space-y-1">
+          <nav class="space-y-1.5">
             <a
               href="dashboard.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">01</span>
+              <span class="text-[10px] text-ink-muted w-4">01</span>
               <span>Dashboard</span>
             </a>
 
             <a
               href="membership.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">02</span>
+              <span class="text-[10px] text-ink-muted w-4">02</span>
               <span>Membership</span>
             </a>
 
             <a
               href="program.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">03</span>
+              <span class="text-[10px] text-ink-muted w-4">03</span>
               <span>Program latihan</span>
             </a>
 
             <a
               href="jadwal.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">04</span>
+              <span class="text-[10px] text-ink-muted w-4">04</span>
               <span>Jadwal kelas</span>
             </a>
 
             <a
               href="nutrisi.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">05</span>
+              <span class="text-[10px] text-ink-muted w-4">05</span>
               <span>Nutrisi</span>
             </a>
 
             <a
               href="notifikasi.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">06</span>
+              <span class="text-[10px] text-ink-muted w-4">06</span>
               <span>Notifikasi</span>
             </a>
 
             <a
               href="pengaturan.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-neutral-900 text-white text-xs font-semibold transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-pine text-white text-xs font-semibold transition"
             >
-              <span class="text-[10px] font-medium text-neutral-300 w-4">07</span>
+              <span class="text-[10px] font-medium text-white/75 w-4">07</span>
               <span>Pengaturan</span>
             </a>
           </nav>
@@ -115,7 +128,7 @@
           <!-- Tombol Keluar khusus tampilan HP -->
           <button
             type="button"
-            class="btn-logout lg:hidden mt-5 w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-semibold text-neutral-800 hover:bg-neutral-200 transition"
+            class="btn-logout lg:hidden mt-5 w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-semibold text-ink hover:bg-white/60 transition"
           >
             Keluar akun &#8599;
           </button>
@@ -124,17 +137,17 @@
 
       <!-- Bagian Bawah Sidebar (Desktop) -->
       <div class="hidden lg:block space-y-6 mt-10">
-        <div class="bg-neutral-200/90 rounded-2xl p-5">
-          <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-800">
+        <div class="bg-sand rounded-2xl p-5">
+          <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-pine">
             Student Pro
           </p>
-          <p class="text-lg font-extrabold tracking-tight leading-snug text-neutral-900 mt-2">
+          <p class="text-lg font-extrabold tracking-tight leading-snug text-ink mt-2">
             Lebih kuat,<br />
             lebih hemat.
           </p>
           <a
             href="membership.html"
-            class="inline-flex items-center gap-1 text-[11px] font-medium text-neutral-800 hover:text-neutral-900 hover:underline mt-4"
+            class="inline-flex items-center gap-1 text-[11px] font-medium text-ink hover:text-pine hover:underline mt-4"
           >
             Kelola membership &rarr;
           </a>
@@ -142,7 +155,7 @@
 
         <button
           type="button"
-          class="btn-logout inline-flex items-center gap-1.5 px-2 text-xs font-medium text-neutral-800 hover:text-neutral-900 hover:underline transition"
+          class="btn-logout inline-flex items-center gap-1.5 px-2 text-xs font-medium text-ink hover:text-pine hover:underline transition"
         >
           Keluar akun &#8599;
         </button>
@@ -154,7 +167,7 @@
 
       <!-- Top Bar -->
       <header class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <h2 class="text-sm font-bold text-neutral-900">Pengaturan akun</h2>
+        <h2 class="text-sm font-bold text-ink">Pengaturan akun</h2>
 
         <div class="flex flex-wrap items-center gap-3">
           <div class="relative flex-1 sm:flex-none">
@@ -162,23 +175,23 @@
               type="search"
               id="inputCari"
               placeholder="Cari kelas, program, bantuan..."
-              class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-neutral-100 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+              class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-mist text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine focus:bg-white transition"
             />
           </div>
 
           <a
             href="notifikasi.html"
-            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-xs font-medium text-neutral-800 transition"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-mist hover:bg-sage/60 text-xs font-medium text-ink transition"
           >
             <span>Notifikasi</span>
-            <span class="font-bold text-neutral-900">3</span>
+            <span class="font-bold text-pine">3</span>
           </a>
 
           <div class="pl-1 text-left">
-            <p id="userName" class="text-xs font-bold text-neutral-900 leading-tight">
+            <p id="userName" class="text-xs font-bold text-ink leading-tight">
               Nama Pengguna
             </p>
-            <p id="userCampus" class="text-[10px] text-neutral-500 leading-tight mt-0.5">
+            <p id="userCampus" class="text-[10px] text-ink-muted leading-tight mt-0.5">
               Asal Instansi &#10003;
             </p>
           </div>
@@ -187,13 +200,13 @@
 
       <!-- Intro Headline -->
       <section class="pt-1 space-y-3">
-        <p class="text-[11px] text-neutral-600">
+        <p class="text-[11px] text-ink-muted">
           Atur
-          <span class="inline-block bg-neutral-300/75 px-1.5 py-0.5 text-neutral-900">target dan preferensi</span>
+          <span class="inline-block bg-sage/60 px-1.5 py-0.5 text-ink">target dan preferensi</span>
           latihanmu.
         </p>
 
-        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-neutral-900">
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-ink">
           Sesuaikan uniFit dengan ritme kuliahmu.
         </h1>
       </section>
@@ -205,12 +218,12 @@
         <div class="xl:col-span-7 space-y-5">
 
           <!-- Card 1: Profil Akun -->
-          <section class="bg-neutral-100 rounded-2xl p-6 sm:p-7">
+          <section class="bg-mist rounded-2xl p-6 sm:p-7">
             <div class="mb-5">
-              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-pine">
                 01 / Profil mahasiswa
               </p>
-              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900 mt-1">
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-ink mt-1">
                 Informasi akun
               </h3>
             </div>
@@ -218,7 +231,7 @@
             <form id="formProfil" class="space-y-4">
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="inputNama" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  <label for="inputNama" class="block text-xs font-bold text-ink mb-1.5">
                     Nama lengkap
                   </label>
                   <input
@@ -226,12 +239,12 @@
                     id="inputNama"
                     placeholder="Contoh: Nama Lengkap"
                     required
-                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine"
                   />
                 </div>
 
                 <div>
-                  <label for="inputInstansi" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  <label for="inputInstansi" class="block text-xs font-bold text-ink mb-1.5">
                     Asal instansi / kampus
                   </label>
                   <input
@@ -239,14 +252,14 @@
                     id="inputInstansi"
                     placeholder="Contoh: Nama Kampus"
                     required
-                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine"
                   />
                 </div>
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="inputEmail" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  <label for="inputEmail" class="block text-xs font-bold text-ink mb-1.5">
                     Email kampus
                   </label>
                   <input
@@ -254,28 +267,28 @@
                     id="inputEmail"
                     placeholder="user@kampus.ac.id"
                     required
-                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine"
                   />
                 </div>
 
                 <div>
-                  <label for="inputTelepon" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  <label for="inputTelepon" class="block text-xs font-bold text-ink mb-1.5">
                     Nomor WhatsApp
                   </label>
                   <input
                     type="tel"
                     id="inputTelepon"
                     placeholder="08xxxxxxxxxx"
-                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine"
                   />
                 </div>
               </div>
 
               <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
-                <p id="statusProfil" class="text-[11px] font-medium text-neutral-600"></p>
+                <p id="statusProfil" class="text-[11px] font-medium text-ink-muted"></p>
                 <button
                   type="submit"
-                  class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+                  class="px-5 py-2.5 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-semibold transition"
                 >
                   Simpan profil
                 </button>
@@ -284,12 +297,12 @@
           </section>
 
           <!-- Card 2: Target & Preferensi Latihan -->
-          <section class="bg-neutral-100 rounded-2xl p-6 sm:p-7">
+          <section class="bg-mist rounded-2xl p-6 sm:p-7">
             <div class="mb-5">
-              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-pine">
                 02 / Personalisasi
               </p>
-              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900 mt-1">
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-ink mt-1">
                 Target &amp; preferensi latihan
               </h3>
             </div>
@@ -297,12 +310,12 @@
             <form id="formTarget" class="space-y-4">
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="selectTujuan" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  <label for="selectTujuan" class="block text-xs font-bold text-ink mb-1.5">
                     Fokus utama
                   </label>
                   <select
                     id="selectTujuan"
-                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink focus:outline-none focus:ring-2 focus:ring-pine"
                   >
                     <option value="Jaga kebugaran &amp; stamina">Jaga kebugaran &amp; stamina</option>
                     <option value="Bangun kekuatan &amp; massa otot">Bangun kekuatan &amp; massa otot</option>
@@ -312,12 +325,12 @@
                 </div>
 
                 <div>
-                  <label for="selectFrekuensi" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  <label for="selectFrekuensi" class="block text-xs font-bold text-ink mb-1.5">
                     Target sesi per minggu
                   </label>
                   <select
                     id="selectFrekuensi"
-                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink focus:outline-none focus:ring-2 focus:ring-pine"
                   >
                     <option value="2">2 sesi / minggu</option>
                     <option value="3" selected>3 sesi / minggu</option>
@@ -329,12 +342,12 @@
 
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <label for="selectWaktu" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  <label for="selectWaktu" class="block text-xs font-bold text-ink mb-1.5">
                     Jam favorit
                   </label>
                   <select
                     id="selectWaktu"
-                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink focus:outline-none focus:ring-2 focus:ring-pine"
                   >
                     <option value="Pagi (06.00–10.00)">Pagi (06.00&ndash;10.00)</option>
                     <option value="Siang (12.00–15.00)">Siang (12.00&ndash;15.00)</option>
@@ -344,7 +357,7 @@
                 </div>
 
                 <div>
-                  <label for="inputTargetKalori" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  <label for="inputTargetKalori" class="block text-xs font-bold text-ink mb-1.5">
                     Target kalori (kcal)
                   </label>
                   <input
@@ -353,12 +366,12 @@
                     min="1200"
                     max="5000"
                     value="2200"
-                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink focus:outline-none focus:ring-2 focus:ring-pine"
                   />
                 </div>
 
                 <div>
-                  <label for="inputTargetAir" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                  <label for="inputTargetAir" class="block text-xs font-bold text-ink mb-1.5">
                     Target air (liter)
                   </label>
                   <input
@@ -368,16 +381,16 @@
                     max="6"
                     step="0.25"
                     value="2.5"
-                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                    class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink focus:outline-none focus:ring-2 focus:ring-pine"
                   />
                 </div>
               </div>
 
               <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
-                <p id="statusTarget" class="text-[11px] font-medium text-neutral-600"></p>
+                <p id="statusTarget" class="text-[11px] font-medium text-ink-muted"></p>
                 <button
                   type="submit"
-                  class="px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+                  class="px-5 py-2.5 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-semibold transition"
                 >
                   Simpan preferensi
                 </button>
@@ -391,72 +404,72 @@
         <div class="xl:col-span-5 space-y-5">
 
           <!-- Card 3: Preferensi Notifikasi -->
-          <section class="bg-neutral-100 rounded-2xl p-6 sm:p-7">
+          <section class="bg-mist rounded-2xl p-6 sm:p-7">
             <div class="mb-5">
-              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-pine">
                 03 / Pengingat
               </p>
-              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900 mt-1">
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-ink mt-1">
                 Preferensi notifikasi
               </h3>
             </div>
 
-            <div class="divide-y divide-neutral-300/70">
+            <div class="divide-y divide-sage/60">
               <label class="py-3.5 flex items-center justify-between gap-4 cursor-pointer">
                 <div>
-                  <p class="text-xs font-bold text-neutral-900">Pengingat jadwal kelas</p>
-                  <p class="text-[11px] text-neutral-600 mt-0.5">Kirim pengingat 30 menit sebelum sesi.</p>
+                  <p class="text-xs font-bold text-ink">Pengingat jadwal kelas</p>
+                  <p class="text-[11px] text-ink-muted mt-0.5">Kirim pengingat 30 menit sebelum sesi.</p>
                 </div>
                 <input
                   type="checkbox"
                   id="prefKelas"
                   checked
-                  class="pref-toggle w-4 h-4 accent-neutral-900 shrink-0"
+                  class="pref-toggle w-4 h-4 accent-pine shrink-0"
                 />
               </label>
 
               <label class="py-3.5 flex items-center justify-between gap-4 cursor-pointer">
                 <div>
-                  <p class="text-xs font-bold text-neutral-900">Pengingat hidrasi harian</p>
-                  <p class="text-[11px] text-neutral-600 mt-0.5">Notifikasi berkala sampai target 2,5 L tercapai.</p>
+                  <p class="text-xs font-bold text-ink">Pengingat hidrasi harian</p>
+                  <p class="text-[11px] text-ink-muted mt-0.5">Notifikasi berkala sampai target 2,5 L tercapai.</p>
                 </div>
                 <input
                   type="checkbox"
                   id="prefHidrasi"
                   checked
-                  class="pref-toggle w-4 h-4 accent-neutral-900 shrink-0"
+                  class="pref-toggle w-4 h-4 accent-pine shrink-0"
                 />
               </label>
 
               <label class="py-3.5 flex items-center justify-between gap-4 cursor-pointer">
                 <div>
-                  <p class="text-xs font-bold text-neutral-900">Promo &amp; info membership</p>
-                  <p class="text-[11px] text-neutral-600 mt-0.5">Penawaran paket mahasiswa dan jadwal kelas baru.</p>
+                  <p class="text-xs font-bold text-ink">Promo &amp; info membership</p>
+                  <p class="text-[11px] text-ink-muted mt-0.5">Penawaran paket mahasiswa dan jadwal kelas baru.</p>
                 </div>
                 <input
                   type="checkbox"
                   id="prefPromo"
-                  class="pref-toggle w-4 h-4 accent-neutral-900 shrink-0"
+                  class="pref-toggle w-4 h-4 accent-pine shrink-0"
                 />
               </label>
             </div>
-            <p id="statusPref" class="text-[11px] font-medium text-neutral-600 mt-3"></p>
+            <p id="statusPref" class="text-[11px] font-medium text-ink-muted mt-3"></p>
           </section>
 
           <!-- Card 4: Keamanan Akun -->
-          <section class="bg-neutral-100 rounded-2xl p-6 sm:p-7">
+          <section class="bg-mist rounded-2xl p-6 sm:p-7">
             <div class="mb-5">
-              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+              <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-pine">
                 04 / Keamanan
               </p>
-              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-neutral-900 mt-1">
+              <h3 class="text-base sm:text-lg font-extrabold tracking-tight text-ink mt-1">
                 Ubah kata sandi
               </h3>
             </div>
 
             <form id="formPassword" class="space-y-3.5">
               <div>
-                <label for="passLama" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                <label for="passLama" class="block text-xs font-bold text-ink mb-1.5">
                   Kata sandi saat ini
                 </label>
                 <input
@@ -464,12 +477,12 @@
                   id="passLama"
                   placeholder="Masukkan kata sandi lama"
                   required
-                  class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine"
                 />
               </div>
 
               <div>
-                <label for="passBaru" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                <label for="passBaru" class="block text-xs font-bold text-ink mb-1.5">
                   Kata sandi baru
                 </label>
                 <input
@@ -478,12 +491,12 @@
                   minlength="8"
                   placeholder="Minimal 8 karakter"
                   required
-                  class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine"
                 />
               </div>
 
               <div>
-                <label for="passKonfirmasi" class="block text-xs font-bold text-neutral-900 mb-1.5">
+                <label for="passKonfirmasi" class="block text-xs font-bold text-ink mb-1.5">
                   Konfirmasi kata sandi baru
                 </label>
                 <input
@@ -492,15 +505,15 @@
                   minlength="8"
                   placeholder="Ulangi kata sandi baru"
                   required
-                  class="w-full px-4 py-2.5 rounded-lg bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+                  class="w-full px-4 py-2.5 rounded-lg bg-white border border-sage text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine"
                 />
               </div>
 
-              <p id="statusPassword" class="text-[11px] font-medium text-neutral-600 min-h-[1rem]"></p>
+              <p id="statusPassword" class="text-[11px] font-medium text-ink-muted min-h-[1rem]"></p>
 
               <button
                 type="submit"
-                class="w-full text-center px-5 py-2.5 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition"
+                class="w-full text-center px-5 py-2.5 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-semibold transition"
               >
                 Perbarui kata sandi
               </button>
@@ -545,7 +558,7 @@
       el.textContent = message;
       el.className = isError
         ? 'text-[11px] font-semibold text-red-600'
-        : 'text-[11px] font-semibold text-neutral-900';
+        : 'text-[11px] font-semibold text-pine';
       setTimeout(() => {
         if (el.textContent === message) el.textContent = '';
       }, 3000);
@@ -642,6 +655,6 @@
   </script>
   <script src="js/data.js"></script>
   <script src="js/frontend.js"></script>
-<script src="js/user.js"></script>
+  <script src="js/user.js"></script>
 </body>
 </html>

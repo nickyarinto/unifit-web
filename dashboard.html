@@ -18,23 +18,36 @@
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
           },
+          colors: {
+            cream: '#FBF9F4',
+            sidebar: '#E3ECE8',
+            pine: '#354F47',
+            'pine-dark': '#2A4039',
+            'pine-soft': '#6C837A',
+            sage: '#C8D8CE',
+            mist: '#E9EFEA',
+            sand: '#EAE0D0',
+            sky: '#DCE7EE',
+            ink: '#1F2D28',
+            'ink-muted': '#55635D',
+          },
         },
       },
     };
   </script>
 </head>
-<body class="bg-white text-neutral-900 font-sans antialiased">
+<body class="bg-cream text-ink font-sans antialiased">
 
   <div class="min-h-screen flex flex-col lg:flex-row">
 
     <!-- SIDEBAR -->
-    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-neutral-100 px-6 py-7 flex flex-col justify-between">
+    <aside class="w-full lg:w-60 xl:w-64 shrink-0 bg-sidebar px-6 py-7 flex flex-col justify-between">
       <div>
         <!-- Brand -->
         <div class="flex items-center justify-between lg:block mb-9">
           <a href="index.html" class="block w-fit">
-            <span class="block text-2xl font-extrabold tracking-tight leading-none">uniFit</span>
-            <span class="block text-[9px] font-medium tracking-[0.08em] uppercase text-neutral-600 mt-1.5">
+            <span class="block text-2xl font-extrabold tracking-tight leading-none text-pine">uniFit</span>
+            <span class="block text-[9px] font-medium tracking-[0.08em] uppercase text-ink-muted mt-1.5">
               Student Fitness Club
             </span>
           </a>
@@ -43,7 +56,7 @@
           <button
             type="button"
             id="btnToggleSidebar"
-            class="lg:hidden px-3 py-1.5 rounded-lg bg-neutral-200 text-xs font-semibold text-neutral-900"
+            class="lg:hidden px-3 py-1.5 rounded-lg bg-sage/70 text-xs font-semibold text-ink"
           >
             Menu
           </button>
@@ -51,64 +64,64 @@
 
         <!-- Navigasi -->
         <div id="sidebarNav" class="hidden lg:block">
-          <p class="text-[9px] font-bold tracking-[0.08em] uppercase text-neutral-500 px-3 mb-3">
+          <p class="text-[9px] font-bold tracking-[0.08em] uppercase text-ink-muted px-3 mb-3">
             Workspace
           </p>
 
-          <nav class="space-y-1">
+          <nav class="space-y-1.5">
             <a
               href="dashboard.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-neutral-900 text-white text-xs font-semibold transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-pine text-white text-xs font-semibold transition"
             >
-              <span class="text-[10px] font-medium text-neutral-300 w-4">01</span>
+              <span class="text-[10px] font-medium text-white/75 w-4">01</span>
               <span>Dashboard</span>
             </a>
 
             <a
               href="membership.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">02</span>
+              <span class="text-[10px] text-ink-muted w-4">02</span>
               <span>Membership</span>
             </a>
 
             <a
               href="program.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">03</span>
+              <span class="text-[10px] text-ink-muted w-4">03</span>
               <span>Program latihan</span>
             </a>
 
             <a
               href="jadwal.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">04</span>
+              <span class="text-[10px] text-ink-muted w-4">04</span>
               <span>Jadwal kelas</span>
             </a>
 
             <a
               href="nutrisi.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">05</span>
+              <span class="text-[10px] text-ink-muted w-4">05</span>
               <span>Nutrisi</span>
             </a>
 
             <a
               href="notifikasi.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">06</span>
+              <span class="text-[10px] text-ink-muted w-4">06</span>
               <span>Notifikasi</span>
             </a>
 
             <a
               href="pengaturan.html"
-              class="flex items-center gap-4 px-3.5 py-3 rounded-xl text-neutral-700 hover:bg-neutral-200/70 text-xs font-medium transition"
+              class="flex items-center gap-4 px-3.5 py-3 rounded-xl bg-white/35 text-ink hover:bg-white/60 text-xs font-medium transition"
             >
-              <span class="text-[10px] text-neutral-500 w-4">07</span>
+              <span class="text-[10px] text-ink-muted w-4">07</span>
               <span>Pengaturan</span>
             </a>
           </nav>
@@ -116,17 +129,17 @@
       </div>
 
       <!-- Kartu Promo Bawah -->
-      <div class="hidden lg:block bg-neutral-200/90 rounded-2xl p-5 mt-10">
-        <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-800">
+      <div class="hidden lg:block bg-sand rounded-2xl p-5 mt-10">
+        <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-pine">
           Student Pro
         </p>
-        <p class="text-lg font-extrabold tracking-tight leading-snug text-neutral-900 mt-2">
+        <p class="text-lg font-extrabold tracking-tight leading-snug text-ink mt-2">
           Lebih kuat,<br />
           lebih hemat.
         </p>
         <a
           href="membership.html"
-          class="inline-flex items-center gap-1 text-[11px] font-medium text-neutral-800 hover:text-neutral-900 hover:underline mt-4"
+          class="inline-flex items-center gap-1 text-[11px] font-medium text-ink hover:text-pine hover:underline mt-4"
         >
           Kelola membership &rarr;
         </a>
@@ -138,7 +151,7 @@
 
       <!-- Top Bar -->
       <header class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <h2 class="text-sm font-bold text-neutral-900">Ringkasan aktivitas</h2>
+        <h2 class="text-sm font-bold text-ink">Ringkasan aktivitas</h2>
 
         <div class="flex flex-wrap items-center gap-3">
           <div class="relative flex-1 sm:flex-none">
@@ -146,23 +159,23 @@
               type="search"
               id="inputCari"
               placeholder="Cari kelas, program, bantuan..."
-              class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-neutral-100 text-xs text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:bg-white transition"
+              class="w-full sm:w-64 px-4 py-2.5 rounded-xl bg-mist text-xs text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-pine focus:bg-white transition"
             />
           </div>
 
           <a
             href="notifikasi.html"
-            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 text-xs font-medium text-neutral-800 transition"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-mist hover:bg-sage/60 text-xs font-medium text-ink transition"
           >
             <span>Notifikasi</span>
-            <span class="font-bold text-neutral-900">3</span>
+            <span class="font-bold text-pine">3</span>
           </a>
 
           <div class="pl-1 text-left">
-            <p id="userName" class="text-xs font-bold text-neutral-900 leading-tight">
+            <p id="userName" class="text-xs font-bold text-ink leading-tight">
               Nama Pengguna
             </p>
-            <p id="userCampus" class="text-[10px] text-neutral-500 leading-tight mt-0.5">
+            <p id="userCampus" class="text-[10px] text-ink-muted leading-tight mt-0.5">
               Asal instansi Pengguna &#10003;
             </p>
           </div>
@@ -171,18 +184,18 @@
 
       <!-- Greeting & CTA -->
       <section class="pt-2">
-        <p id="tanggalHariIni" class="text-[11px] text-neutral-600 mb-3">
+        <p id="tanggalHariIni" class="text-[11px] text-ink-muted mb-3">
           Hari, Tanggal, Bulan, Tahun
         </p>
 
         <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
           <div>
-            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-neutral-900">
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-ink">
               Halo <span id="sapaNama">User</span>, siap lanjutin
-              <span class="inline-block bg-neutral-300/80 px-2 py-0.5">progresmu?</span>
+              <span class="inline-block bg-sage/80 px-2 py-0.5">progresmu?</span>
             </h1>
             <p class="mt-2">
-              <span class="inline-block bg-neutral-300/80 px-1.5 py-0.5 text-[11px] text-neutral-800">
+              <span class="inline-block bg-sage/50 px-1.5 py-0.5 text-[11px] text-ink-muted">
                 Badan sehat, aset paling hebat.
               </span>
             </p>
@@ -191,7 +204,7 @@
           <button
             type="button"
             id="btnCheckIn"
-            class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition w-fit shrink-0"
+            class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-semibold transition w-fit shrink-0"
           >
             Check-in gym &#8599;
           </button>
@@ -200,10 +213,10 @@
 
       <!-- Hero Banner & Streak Card -->
       <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <!-- Dark Motivational Card -->
-        <div class="lg:col-span-8 bg-neutral-900 text-white rounded-2xl p-7 sm:p-8 flex flex-col justify-between min-h-[180px]">
+        <!-- Dark Green Motivational Card -->
+        <div class="lg:col-span-8 bg-pine text-white rounded-2xl p-7 sm:p-8 flex flex-col justify-between min-h-[180px]">
           <div>
-            <p class="text-[9px] font-semibold tracking-[0.08em] uppercase text-neutral-300">
+            <p class="text-[9px] font-semibold tracking-[0.08em] uppercase text-white/75">
               Week 03 / Keep it up
             </p>
             <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight mt-3">
@@ -212,7 +225,7 @@
             </h2>
           </div>
 
-          <div class="flex items-center gap-1.5 text-xs text-neutral-200 mt-5">
+          <div class="flex items-center gap-1.5 text-xs text-white/90 mt-5">
             <span id="streakTeks">Weekly streak: 3 of 4 sessions</span>
             <svg
               class="w-3.5 h-3.5 text-white shrink-0"
@@ -226,17 +239,17 @@
         </div>
 
         <!-- Konsistensi Card -->
-        <div class="lg:col-span-4 bg-neutral-100 rounded-2xl p-7 flex flex-col justify-between min-h-[180px]">
+        <div class="lg:col-span-4 bg-mist rounded-2xl p-7 flex flex-col justify-between min-h-[180px]">
           <div>
-            <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-600">
+            <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-ink-muted">
               Konsistensi kamu
             </p>
-            <p class="text-4xl font-extrabold tracking-tight text-neutral-900 mt-4">
+            <p class="text-4xl font-extrabold tracking-tight text-pine mt-4">
               7 hari
             </p>
           </div>
 
-          <p class="text-[11px] text-neutral-600 mt-5">
+          <p class="text-[11px] text-ink-muted mt-5">
             Streak terbaikmu bulan ini. Pertahankan!
           </p>
         </div>
@@ -244,40 +257,40 @@
 
       <!-- 4 KPI Cards -->
       <section class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-        <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
-          <p class="text-[11px] text-neutral-600">Sesi bulan ini</p>
-          <p id="sesiBulan" class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">12</p>
-          <p class="text-[10px] text-neutral-500 mt-2">&uarr; 4 dari bulan lalu</p>
+        <div class="bg-mist rounded-2xl p-5 sm:p-6">
+          <p class="text-[11px] text-ink-muted">Sesi bulan ini</p>
+          <p id="sesiBulan" class="text-3xl font-extrabold tracking-tight text-ink mt-3">12</p>
+          <p class="text-[10px] text-ink-muted mt-2">&uarr; 4 dari bulan lalu</p>
         </div>
 
-        <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
-          <p class="text-[11px] text-neutral-600">Kalori terbakar</p>
-          <p class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">2.850</p>
-          <p class="text-[10px] text-neutral-500 mt-2">kcal / minggu ini</p>
+        <div class="bg-mist rounded-2xl p-5 sm:p-6">
+          <p class="text-[11px] text-ink-muted">Kalori terbakar</p>
+          <p class="text-3xl font-extrabold tracking-tight text-ink mt-3">2.850</p>
+          <p class="text-[10px] text-ink-muted mt-2">kcal / minggu ini</p>
         </div>
 
-        <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
-          <p class="text-[11px] text-neutral-600">Menit aktif</p>
-          <p id="menitAktif" class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">540</p>
-          <p class="text-[10px] text-neutral-500 mt-2">Target 600 menit</p>
+        <div class="bg-mist rounded-2xl p-5 sm:p-6">
+          <p class="text-[11px] text-ink-muted">Menit aktif</p>
+          <p id="menitAktif" class="text-3xl font-extrabold tracking-tight text-ink mt-3">540</p>
+          <p class="text-[10px] text-ink-muted mt-2">Target 600 menit</p>
         </div>
 
-        <div class="bg-neutral-100 rounded-2xl p-5 sm:p-6">
-          <p class="text-[11px] text-neutral-600">Berat badan</p>
-          <p class="text-3xl font-extrabold tracking-tight text-neutral-900 mt-3">68,5</p>
-          <p class="text-[10px] text-neutral-500 mt-2">kg &bull; turun 1,5 kg</p>
+        <div class="bg-mist rounded-2xl p-5 sm:p-6">
+          <p class="text-[11px] text-ink-muted">Berat badan</p>
+          <p class="text-3xl font-extrabold tracking-tight text-ink mt-3">68,5</p>
+          <p class="text-[10px] text-ink-muted mt-2">kg &bull; turun 1,5 kg</p>
         </div>
       </section>
 
       <!-- Aktivitas Mingguan & Kelas Berikutnya -->
       <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
         <!-- Chart Batang Mingguan -->
-        <div class="lg:col-span-8 bg-neutral-100 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+        <div class="lg:col-span-8 bg-mist rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
           <div class="flex items-center justify-between gap-3 mb-6">
-            <h3 class="text-sm sm:text-base font-bold text-neutral-900">Aktivitas mingguan</h3>
+            <h3 class="text-sm sm:text-base font-bold text-ink">Aktivitas mingguan</h3>
             <button
               type="button"
-              class="text-[11px] font-medium text-neutral-600 hover:text-neutral-900 transition"
+              class="text-[11px] font-medium text-ink-muted hover:text-pine transition"
             >
               Minggu ini &#9662;
             </button>
@@ -286,74 +299,74 @@
           <div class="grid grid-cols-7 gap-3 sm:gap-5 items-end pt-2">
             <!-- Sen -->
             <div class="flex flex-col items-center gap-2.5">
-              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
-                <div class="w-full h-[46%] bg-neutral-500 rounded-t-sm"></div>
+              <div class="w-6 sm:w-8 h-28 bg-sage/70 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[46%] bg-pine-soft rounded-t-sm"></div>
               </div>
-              <span class="text-[10px] text-neutral-600">Sen</span>
+              <span class="text-[10px] text-ink-muted">Sen</span>
             </div>
 
             <!-- Sel -->
             <div class="flex flex-col items-center gap-2.5">
-              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
-                <div class="w-full h-[68%] bg-neutral-500 rounded-t-sm"></div>
+              <div class="w-6 sm:w-8 h-28 bg-sage/70 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[68%] bg-pine-soft rounded-t-sm"></div>
               </div>
-              <span class="text-[10px] text-neutral-600">Sel</span>
+              <span class="text-[10px] text-ink-muted">Sel</span>
             </div>
 
             <!-- Rab -->
             <div class="flex flex-col items-center gap-2.5">
-              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
-                <div class="w-full h-[32%] bg-neutral-500 rounded-t-sm"></div>
+              <div class="w-6 sm:w-8 h-28 bg-sage/70 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[32%] bg-pine-soft rounded-t-sm"></div>
               </div>
-              <span class="text-[10px] text-neutral-600">Rab</span>
+              <span class="text-[10px] text-ink-muted">Rab</span>
             </div>
 
             <!-- Kam -->
             <div class="flex flex-col items-center gap-2.5">
-              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
-                <div class="w-full h-[92%] bg-neutral-500 rounded-t-sm"></div>
+              <div class="w-6 sm:w-8 h-28 bg-sage/70 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[92%] bg-pine-soft rounded-t-sm"></div>
               </div>
-              <span class="text-[10px] text-neutral-600">Kam</span>
+              <span class="text-[10px] text-ink-muted">Kam</span>
             </div>
 
             <!-- Jum -->
             <div class="flex flex-col items-center gap-2.5">
-              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
-                <div class="w-full h-[58%] bg-neutral-500 rounded-t-sm"></div>
+              <div class="w-6 sm:w-8 h-28 bg-sage/70 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[58%] bg-pine-soft rounded-t-sm"></div>
               </div>
-              <span class="text-[10px] text-neutral-600">Jum</span>
+              <span class="text-[10px] text-ink-muted">Jum</span>
             </div>
 
             <!-- Sab (Peak) -->
             <div class="flex flex-col items-center gap-2.5">
-              <div class="w-6 sm:w-8 h-32 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
-                <div class="w-full h-full bg-neutral-900 rounded-md"></div>
+              <div class="w-6 sm:w-8 h-32 bg-sage/70 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-full bg-pine rounded-md"></div>
               </div>
-              <span class="text-[10px] font-semibold text-neutral-900">Sab</span>
+              <span class="text-[10px] font-semibold text-pine">Sab</span>
             </div>
 
             <!-- Min -->
             <div class="flex flex-col items-center gap-2.5">
-              <div class="w-6 sm:w-8 h-28 bg-neutral-300/80 rounded-md overflow-hidden flex items-end">
-                <div class="w-full h-[18%] bg-neutral-500 rounded-t-sm"></div>
+              <div class="w-6 sm:w-8 h-28 bg-sage/70 rounded-md overflow-hidden flex items-end">
+                <div class="w-full h-[18%] bg-pine-soft rounded-t-sm"></div>
               </div>
-              <span class="text-[10px] text-neutral-600">Min</span>
+              <span class="text-[10px] text-ink-muted">Min</span>
             </div>
           </div>
         </div>
 
         <!-- Kelas Berikutnya -->
-        <div class="lg:col-span-4 bg-neutral-100 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+        <div class="lg:col-span-4 bg-mist rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
           <div>
-            <h3 class="text-sm sm:text-base font-bold text-neutral-900">Kelas berikutnya</h3>
+            <h3 class="text-sm sm:text-base font-bold text-ink">Kelas berikutnya</h3>
 
-            <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-700 mt-5">
+            <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-pine mt-5">
               Hari ini &bull; 16.00 &ndash; 17.00
             </p>
-            <p class="text-xl font-extrabold tracking-tight text-neutral-900 mt-1.5">
+            <p class="text-xl font-extrabold tracking-tight text-ink mt-1.5">
               Full body circuit
             </p>
-            <p class="text-[11px] text-neutral-600 leading-relaxed mt-2">
+            <p class="text-[11px] text-ink-muted leading-relaxed mt-2">
               Studio A &bull; Coach Raka<br />
               45 menit latihan + 15 menit recovery
             </p>
@@ -361,7 +374,7 @@
 
           <a
             href="jadwal.html"
-            class="mt-6 w-full text-left px-4 py-3 rounded-lg bg-neutral-200 hover:bg-neutral-300 text-xs font-semibold text-neutral-900 transition"
+            class="mt-6 w-full text-left px-4 py-3 rounded-lg bg-sky hover:bg-sage/60 text-xs font-semibold text-ink transition"
           >
             Lihat booking &rarr;
           </a>
@@ -369,15 +382,15 @@
       </section>
 
       <!-- Program Hari Ini -->
-      <section class="bg-neutral-100 rounded-2xl px-6 sm:px-7 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <section class="bg-mist rounded-2xl px-6 sm:px-7 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-neutral-700">
+          <p class="text-[9px] font-bold tracking-[0.06em] uppercase text-pine">
             Program hari ini
           </p>
-          <h3 class="text-lg sm:text-xl font-extrabold tracking-tight text-neutral-900 mt-1">
+          <h3 class="text-lg sm:text-xl font-extrabold tracking-tight text-ink mt-1">
             Upper body &bull; Strength builder
           </h3>
-          <div class="flex flex-wrap items-center gap-4 text-[11px] text-neutral-600 mt-1.5">
+          <div class="flex flex-wrap items-center gap-4 text-[11px] text-ink-muted mt-1.5">
             <span>6 gerakan</span>
             <span>45 menit</span>
             <span>Level pemula&ndash;menengah</span>
@@ -387,7 +400,7 @@
         <button
           type="button"
           id="btnMulaiLatihan"
-          class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold transition w-fit shrink-0"
+          class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-pine hover:bg-pine-dark text-white text-xs font-semibold transition w-fit shrink-0"
         >
           Mulai latihan &rarr;
         </button>
@@ -409,6 +422,6 @@
   </script>
   <script src="js/data.js"></script>
   <script src="js/frontend.js"></script>
-<script src="js/user.js"></script>
+  <script src="js/user.js"></script>
 </body>
 </html>
